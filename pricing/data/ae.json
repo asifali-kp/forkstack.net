@@ -1,0 +1,25 @@
+{
+  "currency": "AED",
+  "locale": "en-US",
+  "plans": {
+    "counter": {
+      "first": 1000,
+      "renew": 450
+    },
+    "cafe": {
+      "first": 1500,
+      "renew": 600
+    },
+    "restaurant": {
+      "first": 2250,
+      "renew": 900
+    }
+  },
+  "text": {
+    "country": "the UAE",
+    "currencyName": "UAE dirhams",
+    "tax": "+ 5% VAT",
+    "taxNote": "Prices exclude 5% VAT.",
+    "taxAnswer": "No. Prices exclude 5% VAT, which is added to the invoice."
+  }
+}

@@ -1,0 +1,187 @@
+/* Page-specific layout for /pos/ */
+
+.sub-head {
+  padding: clamp(44px, 6vw, 72px) 0 clamp(48px, 6vw, 72px);
+}
+
+.sub-copy {
+  max-width: 920px;
+}
+
+.sub-copy > * + * {
+  margin-top: 18px;
+}
+
+.sub-copy .btn-row {
+  margin-top: 28px;
+}
+
+.sub-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.sub-brand img {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.sub-stage {
+  margin-top: 40px;
+}
+
+.sub-stage .hero-floor,
+.sub-stage .hero-bill-pane {
+  min-width: 0;
+}
+
+/* Kitchen display grid inside #panel-kitchen */
+.pos-kds-cols .ui-kds-col {
+  min-width: 0;
+}
+
+.pos-kds-cols .ui-kds-top > span:first-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pos-kds-ready {
+  margin-top: auto;
+  width: 100%;
+  padding: 5px 8px;
+  font-size: 11px;
+}
+
+/* Segmented tabs above .tile */
+.tab-tile {
+  padding: 32px;
+}
+
+.tab-grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.tab-pane-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.tab-pane-copy .checklist {
+  margin-top: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.tab-pane-copy .checklist li {
+  margin-top: 8px;
+  font-size: 14.5px;
+  color: var(--ink-2);
+}
+
+.tab-pane-media {
+  min-width: 0;
+}
+
+.tab-pane-screen img {
+  width: 100%;
+  height: auto;
+}
+
+/* Waiter handheld phones inside .tile */
+.handheld-stage {
+  margin-top: 28px;
+  margin-bottom: -28px;
+  padding-top: 8px;
+  display: flex;
+  justify-content: center;
+}
+
+.handheld-stage .mock-phones {
+  max-width: 660px;
+}
+
+/* Printing tile pair */
+.printer-pane {
+  padding: 14px;
+  display: grid;
+  gap: 12px;
+}
+
+.printer-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.printer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+
+.printer-row:last-child {
+  border-bottom: 0;
+}
+
+.printer-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* Platform table inside .ui-frame */
+.ui-table-scroll {
+  overflow-x: auto;
+}
+
+.table-note {
+  margin-top: 14px;
+}
+
+@media (max-width: 900px) {
+  .tab-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 760px) {
+  .ui-kds-cols.pos-kds-cols {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .tab-tile {
+    padding: 22px;
+  }
+
+  .ui-kds-cols.pos-kds-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .handheld-stage {
+    margin-bottom: -22px;
+  }
+
+  .printer-row {
+    flex-wrap: wrap;
+  }
+}

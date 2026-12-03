@@ -1,0 +1,427 @@
+/* Page-specific layout for /erp/ */
+
+.sub-head {
+  padding: clamp(44px, 6vw, 72px) 0 clamp(48px, 6vw, 72px);
+}
+
+.sub-copy {
+  max-width: 920px;
+}
+
+.sub-copy > * + * {
+  margin-top: 18px;
+}
+
+.sub-copy .btn-row {
+  margin-top: 28px;
+}
+
+.sub-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.sub-brand img {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.sub-stage {
+  margin-top: 40px;
+}
+
+/* Segmented tabs above .tile */
+.tab-tile {
+  padding: 32px;
+}
+
+.tab-grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.tab-pane-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.tab-pane-copy .checklist {
+  margin-top: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.tab-pane-copy .checklist li {
+  margin-top: 8px;
+  font-size: 14.5px;
+  color: var(--ink-2);
+}
+
+.tab-pane-media {
+  min-width: 0;
+}
+
+.tab-pane-screen img {
+  width: 100%;
+  height: auto;
+}
+
+/* Rebuilt ERP dashboard (.sub-stage) */
+.erp-dash {
+  display: grid;
+  grid-template-columns: 176px minmax(0, 1fr);
+}
+
+.erp-sidebar {
+  background: var(--bg-2);
+  border-right: 1px solid var(--line);
+  padding: 12px 10px;
+}
+
+.erp-nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.erp-nav li {
+  padding: 7px 10px;
+  border-radius: var(--radius-btn);
+  border: 1px solid transparent;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.erp-nav li.is-active {
+  background: var(--bg);
+  border-color: var(--line);
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.erp-main {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.erp-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.erp-kpi {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px 14px;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.erp-kpi-label {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.erp-kpi-val {
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.erp-kpi-val.is-warn {
+  color: var(--warn);
+}
+
+.erp-lower {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.erp-panel {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.erp-panel--table {
+  padding: 0;
+  overflow: hidden;
+}
+
+.erp-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.erp-panel--table .erp-panel-head {
+  margin-bottom: 0;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.erp-panel-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.erp-chart.ui-chart {
+  height: 108px;
+  margin-top: auto;
+}
+
+.erp-chart-days {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.erp-chart-days > span {
+  flex: 1;
+  text-align: center;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--muted);
+}
+
+.erp-chart-days > span.is-hi {
+  color: var(--brand-ink);
+  font-weight: 500;
+}
+
+/* Rebuilt Day report (.tab-pane-media) */
+.erp-report {
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.erp-report-rows {
+  display: flex;
+  flex-direction: column;
+}
+
+.erp-report-rows .ui-row {
+  padding: 8px 0;
+}
+
+.erp-report-sales .ui-row-l,
+.erp-report-sales .ui-amt {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.erp-report-foot {
+  display: flex;
+}
+
+.erp-wa-btn {
+  width: 100%;
+}
+
+/* Nine modules grid */
+.module-tile {
+  padding: 22px 24px;
+  gap: 8px;
+}
+
+.module-tile--core {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+}
+
+.module-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.module-tile .tile-text {
+  font-size: 14.5px;
+}
+
+/* Roles table inside .ui-frame */
+.ui-table-scroll {
+  overflow-x: auto;
+}
+
+.roles-table td:first-child {
+  font-weight: 500;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+/* Reporting pack list inside .ui-frame */
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.report-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  font-size: 14.5px;
+  color: var(--ink);
+}
+
+.report-row:nth-child(2n) {
+  border-right: 0;
+}
+
+.report-row:nth-last-child(-n+2) {
+  border-bottom: 0;
+}
+
+.report-tag {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: var(--radius-tag);
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .tab-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .erp-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .erp-lower {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .report-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .report-row {
+    border-right: 0;
+  }
+
+  .report-row:nth-last-child(-n+2) {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .report-row:last-child {
+    border-bottom: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .tab-tile {
+    padding: 22px;
+  }
+
+  .erp-dash-frame .ui-bar,
+  .erp-report-frame .ui-bar {
+    height: auto;
+    min-height: 36px;
+    padding: 8px 12px;
+    flex-wrap: wrap;
+    gap: 4px 10px;
+  }
+
+  .erp-dash {
+    grid-template-columns: 1fr;
+  }
+
+  .erp-sidebar {
+    display: none;
+  }
+
+  .erp-main {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .erp-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .erp-kpi {
+    padding: 10px 12px;
+  }
+
+  .erp-kpi-val {
+    font-size: 16px;
+  }
+
+  .erp-panel {
+    padding: 12px;
+  }
+
+  .erp-panel--table {
+    padding: 0;
+  }
+
+  .erp-panel--table .erp-panel-head {
+    padding: 10px 12px;
+  }
+
+  .erp-mini-table th,
+  .erp-mini-table td {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .erp-report {
+    padding: 12px 14px 14px;
+  }
+}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#FAF8F5">
+<meta name="theme-color" content="#FFFFFF">
 <title>Privacy — ForkStack</title>
 <meta name="description" content="What data ForkStack holds, where it lives, who can reach it, and how to get it back or have it deleted.">
 <link rel="canonical" href="https://forkstack.net/legal/privacy/">
@@ -13,90 +13,104 @@
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
-<link rel="stylesheet" href="/styles.css?v=20261101l">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/styles.css?v=10">
+<link rel="stylesheet" href="/mockups.css?v=10">
+<link rel="stylesheet" href="/legal/legal.css?v=10">
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="/"><img class="logo-on-paper" src="/assets/brand/logo.svg" alt="ForkStack" width="139" height="32"><img class="logo-on-dark" src="/assets/brand/logo-dark.svg" alt="" aria-hidden="true" width="139" height="32"></a>
-    <nav class="nav" aria-label="Primary">
-      <div class="nav-group" data-open="false">
-        <button type="button" aria-expanded="false">Product<svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
-        <div class="nav-menu">
-          <a href="/forkstack-ai/">ForkStack AI<span class="desc">Ask your restaurant a question</span></a>
-          <a href="/erp/">ERP<span class="desc">The back office, with the assistant built in</span></a>
-          <a href="/pos/">POS<span class="desc">The till the numbers come from</span></a>
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="logo" href="/" aria-label="ForkStack home"><img class="logo-on-light" src="/assets/brand/logo.svg" width="139" height="32" alt="ForkStack"><img class="logo-on-night" src="/assets/brand/logo-dark.svg" width="139" height="32" alt="" aria-hidden="true"></a>
+    <nav class="main-nav" aria-label="Primary">
+      <div class="nav-dd" data-dd>
+        <button type="button" class="nav-link" aria-expanded="false" data-dd-trigger>Products <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        <div class="nav-panel" data-dd-panel>
+          <a class="nav-product" href="/pos/" data-product="pos"><img src="/assets/brand/products/pos-tile.svg" width="36" height="36" alt=""><span><b>ForkStack POS</b><small>The till, online or not</small></span></a>
+          <a class="nav-product" href="/erp/" data-product="erp"><img src="/assets/brand/products/erp-tile.svg" width="36" height="36" alt=""><span><b>ForkStack ERP</b><small>The back office</small></span></a>
+          <a class="nav-product" href="/forkstack-ai/" data-product="ai"><img src="/assets/brand/products/ai-tile.svg" width="36" height="36" alt=""><span><b>ForkStack AI</b><small>Ask your restaurant a question</small></span></a>
         </div>
       </div>
-      <a href="/demo/">Demo</a>
-      <a href="/download/">Download</a>
+      <a class="nav-link" href="/pricing/">Pricing</a>
+      <a class="nav-link" href="/demo/">Demo</a>
+      <a class="nav-link" href="/download/">Download</a>
     </nav>
-    <div class="header-cta">
-      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></button>
-      <a class="btn btn-primary btn-sm" href="/contact/">Talk to sales</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Open menu">
-        <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 1h18M0 6h18M0 11h18" stroke="currentColor" stroke-width="1.5"/></svg>
-      </button>
+    <div class="header-actions">
+      <a class="btn btn--sm" href="/contact/">Talk to sales</a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-btn><span></span><span></span></button>
     </div>
   </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu hidden><a href="/pos/">POS</a><a href="/erp/">ERP</a><a href="/forkstack-ai/">ForkStack AI</a><a href="/pricing/">Pricing</a><a href="/demo/">Demo</a><a href="/download/">Download</a><a class="btn" href="/contact/">Talk to sales</a></div>
 </header>
-<div class="mobile-nav" data-open="false">
-  <div class="wrap">
-    <a href="/forkstack-ai/">ForkStack AI</a>
-    <a href="/erp/">ERP</a>
-    <a href="/pos/">POS</a>
-    <a href="/demo/">Demo</a>
-    <a href="/download/">Download</a>
-    <a class="btn btn-primary" href="/contact/">Talk to sales</a>
-  </div>
-</div>
 
 <main>
 
-  <section>
-    <div class="wrap">
-      <div class="narrow prose">
-        <p class="eyebrow">Legal</p>
-        <h1 style="margin-bottom:16px">Privacy</h1>
-        <p class="lead">What ForkStack holds, where it lives, and how to get it back.</p>
-        <p class="small mono section-body">Last updated 2026-09-07</p>
+  <section class="legal-head">
+    <div class="container">
+      <h1 class="display">Privacy</h1>
+      <p class="label">Last updated 2026-11-06</p>
+    </div>
+  </section>
 
-        <h2>Who this covers</h2>
-        <p>ForkStack is sold to businesses. The restaurant that licenses it is the controller of the data inside it; ForkStack processes that data on the restaurant's instructions. If you are a member of staff or a customer of a ForkStack outlet, your questions go to that business first.</p>
+  <section class="legal-body">
+    <div class="container">
+      <div class="legal-layout">
+        <aside class="legal-toc" aria-label="Contents">
+          <p class="label legal-toc-title">Contents</p>
+          <ul class="legal-toc-list">
+            <li><a href="#who-this-covers">Who this covers</a></li>
+            <li><a href="#what-the-system-holds">What the system holds</a></li>
+            <li><a href="#what-is-stored-on-the-device">What is stored on the device</a></li>
+            <li><a href="#the-ai-assistant">The AI assistant</a></li>
+            <li><a href="#the-forkstack-ai-app">The ForkStack AI app</a></li>
+            <li><a href="#this-website">This website</a></li>
+            <li><a href="#sharing">Sharing</a></li>
+            <li><a href="#retention">Retention</a></li>
+            <li><a href="#your-rights">Your rights</a></li>
+            <li><a href="#changes">Changes</a></li>
+          </ul>
+        </aside>
 
-        <h2>What the system holds</h2>
-        <ul>
-          <li><strong>Operational records</strong> — orders, bills, tenders, KOT tickets, tables, menu items, recipes, stock movements, expenses, purchases and vendor records.</li>
-          <li><strong>Staff records</strong> — name, role, outlet, wage terms, attendance, payroll runs, advances and settlements. Staff sign in to the till with a 4-digit PIN; PINs are stored hashed, never in the clear.</li>
-          <li><strong>Customer records</strong> — where an outlet chooses to capture them: name, phone number, order history, lifetime spend and last visit.</li>
-          <li><strong>Account records</strong> — the email addresses and password hashes of the people who administer the system.</li>
-          <li><strong>An audit trail</strong> — who changed what, and when.</li>
-        </ul>
-        <p>Every record is scoped to an organization and an outlet. One organization's data is never visible to another.</p>
+        <div class="legal-prose">
+          <h2 id="who-this-covers">Who this covers</h2>
+          <p>ForkStack is sold to businesses. The restaurant that licenses it is the controller of the data inside it; ForkStack processes that data on the restaurant's instructions. If you are a member of staff or a customer of a ForkStack outlet, your questions go to that business first.</p>
 
-        <h2>What is stored on the device</h2>
-        <p>A till keeps a local replica of the data it needs to keep billing during an outage — the menu, the tables, open orders, staff and their hashed PINs, and an outbox of actions not yet sent to the server. It lives in the browser's IndexedDB, or in the equivalent store inside the desktop and mobile apps. It is pruned as it ages and is cleared when the device is unpaired from the outlet.</p>
+          <h2 id="what-the-system-holds">What the system holds</h2>
+          <ul>
+            <li><strong>Operational records</strong> — orders, bills, tenders, KOT tickets, tables, menu items, recipes, stock movements, expenses, purchases and vendor records.</li>
+            <li><strong>Staff records</strong> — name, role, outlet, wage terms, attendance, payroll runs, advances and settlements. Staff sign in to the till with a 4-digit PIN; PINs are stored hashed, never in the clear.</li>
+            <li><strong>Customer records</strong> — where an outlet chooses to capture them: name, phone number, order history, lifetime spend and last visit.</li>
+            <li><strong>Account records</strong> — the email addresses and password hashes of the people who administer the system.</li>
+            <li><strong>An audit trail</strong> — who changed what, and when.</li>
+          </ul>
+          <p>Every record is scoped to an organization and an outlet. One organization's data is never visible to another.</p>
 
-        <h2>The AI assistant</h2>
-        <p>The assistant answers questions using read-only tools that query your own records. It has no tool that creates, edits or deletes anything. Figures are computed on the server and handed to the model as data; the model chooses which tools to call and how to explain the result. Your question, and the data needed to answer it, are sent to the model provider for the duration of that request. The assistant is online-only — it does not run against the offline replica.</p>
+          <h2 id="what-is-stored-on-the-device">What is stored on the device</h2>
+          <p>A till keeps a local replica of the data it needs to keep billing during an outage — the menu, the tables, open orders, staff and their hashed PINs, and an outbox of actions not yet sent to the server. It lives in the browser's IndexedDB, or in the equivalent store inside the desktop and mobile apps. It is pruned as it ages and is cleared when the device is unpaired from the outlet.</p>
 
-        <h2>This website</h2>
-        <p>This site sets no cookies, runs no analytics and embeds no trackers. It loads two web fonts from Google Fonts, which means Google receives the request for those files. The contact form does not submit to a server: it opens your own mail client with the details you typed, so nothing reaches us until you press send in your mail app.</p>
+          <h2 id="the-ai-assistant">The AI assistant</h2>
+          <p>The assistant answers questions using read-only tools that query your own records. It has no tool that creates, edits or deletes anything. Figures are computed on the server and handed to the model as data; the model chooses which tools to call and how to explain the result. Your question, and the data needed to answer it, are sent to the model provider for the duration of that request. The model provider is Google, through the Gemini API. The assistant is online-only — it does not run against the offline replica.</p>
 
-        <h2>Sharing</h2>
-        <p>Operational data is not sold, and is not shared with anyone except: the infrastructure providers that host your instance, the AI model provider when you use the assistant, and anyone your organization's administrator authorises. Nothing is shared for advertising.</p>
+          <h2 id="the-forkstack-ai-app">The ForkStack AI app</h2>
+          <p>The ForkStack AI app for iPhone and iPad signs in with your ForkStack account and reads your business's records to show figures and answer questions; it cannot change anything. Before the first question is sent, the app asks for your permission to share your questions, and the records needed to answer them, with the AI model provider named above, and you can withdraw that permission at any time in Account &amp; Privacy. On the device the app keeps your sign-in in the iOS Keychain and the conversation currently on screen; signing out ends the session, and Account &amp; Privacy can clear the conversation. The app has no advertising, analytics or tracking. To have your account and its data deleted, ask your organization's administrator or use "Request account deletion" in the app, which writes to support@forkstack.net.</p>
 
-        <h2>Retention</h2>
-        <p>Operational records are kept for as long as the licensing business needs them, which for tax and audit purposes is usually several years. When an account is closed, an export can be requested before deletion. Local replicas on devices are cleared on unpairing.</p>
+          <h2 id="this-website">This website</h2>
+          <p>This site sets no cookies, runs no analytics and embeds no trackers. It loads two web fonts from Google Fonts, which means Google receives the request for those files. The contact form does not submit to a server: it opens your own mail client with the details you typed, so nothing reaches us until you press send in your mail app.</p>
 
-        <h2>Your rights</h2>
-        <p>Access, correction, export and deletion requests are honoured through the licensing business, which holds the administrator account and can act on them directly in the ERP. If you need to reach us instead, write to <a class="link-underline" href="mailto:privacy@forkstack.net">privacy@forkstack.net</a> and tell us which outlet you are asking about.</p>
+          <h2 id="sharing">Sharing</h2>
+          <p>Operational data is not sold, and is not shared with anyone except: the infrastructure providers that host your instance, the AI model provider when you use the assistant, and anyone your organization's administrator authorises. Nothing is shared for advertising.</p>
 
-        <h2>Changes</h2>
-        <p>Material changes to this page will be dated at the top. The version you agreed to at signing is the one that governs your contract until you are notified otherwise.</p>
+          <h2 id="retention">Retention</h2>
+          <p>Operational records are kept for as long as the licensing business needs them, which for tax and audit purposes is usually several years. When an account is closed, an export can be requested before deletion. Local replicas on devices are cleared on unpairing.</p>
+
+          <h2 id="your-rights">Your rights</h2>
+          <p>Access, correction, export and deletion requests are honoured through the licensing business, which holds the administrator account and can act on them directly in the ERP. If you need to reach us instead, write to <a class="link" href="mailto:privacy@forkstack.net">privacy@forkstack.net</a> and tell us which outlet you are asking about.</p>
+
+          <h2 id="changes">Changes</h2>
+          <p>Material changes to this page will be dated at the top. The version you agreed to at signing is the one that governs your contract until you are notified otherwise.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -104,44 +118,19 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <div class="cols">
-      <div>
-        <h5>Product</h5>
-        <ul>
-          <li><a href="/forkstack-ai/">ForkStack AI</a></li>
-          <li><a href="/erp/">ERP</a></li>
-          <li><a href="/pos/">POS</a></li>
-          <li><a href="/download/">Download</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5>Company</h5>
-        <ul>
-          <li><a href="/contact/">Contact</a></li>
-          <li><a href="/legal/privacy/">Privacy</a></li>
-          <li><a href="/legal/terms/">Terms</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5>Support</h5>
-        <ul>
-          <li><a href="/contact/">Get help</a></li>
-        </ul>
-      </div>
-      <div>
-        <a class="brand" href="/"><img class="logo-on-paper" src="/assets/brand/logo.svg" alt="ForkStack" width="139" height="32"><img class="logo-on-dark" src="/assets/brand/logo-dark.svg" alt="" aria-hidden="true" width="139" height="32"></a>
-        <p class="small block">AI software for restaurants. The assistant, the till and the back office on one system.</p>
-        <p class="mono small" style="margin-top:8px">Suite 3.4.33</p>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand"><img src="/assets/brand/logo.svg" width="139" height="32" alt="ForkStack"><p>Restaurant software: the till, the back office, and an assistant that answers from both.</p></div>
+      <div class="footer-cols">
+        <div><h4>Products</h4><ul><li><a href="/pos/">POS</a></li><li><a href="/erp/">ERP</a></li><li><a href="/forkstack-ai/">ForkStack AI</a></li><li><a href="/download/">Download</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="/pricing/">Pricing</a></li><li><a href="/demo/">Demo</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="/legal/privacy/">Privacy</a></li><li><a href="/legal/terms/">Terms</a></li></ul></div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 ForkStack</span>
-      <span class="mono">United Arab Emirates</span>
-    </div>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> ForkStack · United Arab Emirates</span></div>
   </div>
 </footer>
 
-<script src="/site.js?v=20261101l" defer></script>
+<script src="/site.js?v=10" defer></script>
 </body>
 </html>

@@ -1,0 +1,691 @@
+/* ForkStack — Device Mockups
+ * Device frames: realistic hardware. Metallic gradients are allowed in this file only, nowhere else on the site.
+ */
+
+/* ==========================================================================
+   Shared resets
+   ========================================================================== */
+
+.mock {
+  margin: 0;
+  box-sizing: border-box;
+  isolation: isolate;
+}
+
+.mock *,
+.mock *::before,
+.mock *::after {
+  box-sizing: border-box;
+}
+
+.mock img {
+  display: block;
+}
+
+.tab-media > .mock-laptop,
+.tab-media > .mock-browser,
+.tab-media > .mock-tablet--landscape,
+.step-media > .mock-laptop,
+.step-media > .mock-browser,
+.step-media > .mock-tablet--landscape,
+.bento-media > .mock-laptop,
+.bento-media > .mock-browser,
+.hero-visual > .mock-laptop,
+.hero-visual > .mock-browser,
+.hero-visual > .mock-stage {
+  width: 100%;
+}
+
+/* ==========================================================================
+   1. MacBook (.mock-laptop)
+   ========================================================================== */
+
+.mock-laptop {
+  display: block;
+  width: 100%;
+  max-width: var(--w, 100%);
+  container-type: inline-size;
+}
+
+.mock-laptop__lid {
+  position: relative;
+  z-index: 1;
+  margin-inline: 7%;
+  background: #0b0c0e;
+  padding: 2.4cqw 1.6cqw 1.5cqw;
+  border-radius: 2.4cqw 2.4cqw 0.6cqw 0.6cqw;
+  border: 0.45cqw solid #c4c6c9;
+  box-shadow:
+    inset 0 0 0 0.15cqw rgba(255, 255, 255, 0.1),
+    0 12px 32px -12px rgba(0, 0, 0, 0.22);
+}
+
+.mock-laptop__lid::before {
+  content: "";
+  position: absolute;
+  top: 3.05cqw;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0.85cqw;
+  height: 0.85cqw;
+  border-radius: 50%;
+  background: #1a212b;
+  box-shadow: inset 0 0 0 0.2cqw #050608;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.mock-laptop__screen {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #0B0F0C;
+  border-radius: 0.7cqw 0.7cqw 0.2cqw 0.2cqw;
+}
+
+.mock-laptop__screen::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 11cqw;
+  height: 2.2cqw;
+  background: #0b0c0e;
+  border-radius: 0 0 0.7cqw 0.7cqw;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.mock-laptop__screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.mock-laptop__base {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 2.2cqw;
+  background: linear-gradient(90deg, #b8bbc0 0%, #d6d8db 8%, #e1e3e6 50%, #d6d8db 92%, #b8bbc0 100%);
+  border-radius: 0.15cqw 0.15cqw 1.1cqw 1.1cqw;
+  box-shadow:
+    inset 0 0.24cqw 0 rgba(0, 0, 0, 0.18),
+    inset 0 -0.25cqw 0 rgba(0, 0, 0, 0.12),
+    0 0.45cqw 0.9cqw -0.25cqw rgba(0, 0, 0, 0.22),
+    0 1.6cqw 2.8cqw -1.2cqw rgba(0, 0, 0, 0.2);
+}
+
+.mock-laptop__base::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 16%;
+  height: 0.9cqw;
+  background: linear-gradient(180deg, #9da1a7 0%, #b7bac0 100%);
+  border-radius: 0 0 0.8cqw 0.8cqw;
+  box-shadow: inset 0 -0.15cqw 0 rgba(255, 255, 255, 0.35);
+}
+
+.mock-laptop--space .mock-laptop__lid,
+.section--night .mock-laptop .mock-laptop__lid,
+.hero--night .mock-laptop .mock-laptop__lid {
+  border-color: #484b50;
+}
+
+.mock-laptop--space .mock-laptop__base,
+.section--night .mock-laptop .mock-laptop__base,
+.hero--night .mock-laptop .mock-laptop__base {
+  background: linear-gradient(90deg, #323539 0%, #4b4e54 8%, #585c63 50%, #4b4e54 92%, #323539 100%);
+  box-shadow:
+    inset 0 0.24cqw 0 rgba(0, 0, 0, 0.35),
+    inset 0 -0.25cqw 0 rgba(0, 0, 0, 0.25),
+    0 0.45cqw 0.9cqw -0.25cqw rgba(0, 0, 0, 0.32),
+    0 1.6cqw 2.8cqw -1.2cqw rgba(0, 0, 0, 0.28);
+}
+
+.mock-laptop--space .mock-laptop__base::before,
+.section--night .mock-laptop .mock-laptop__base::before,
+.hero--night .mock-laptop .mock-laptop__base::before {
+  background: linear-gradient(180deg, #242629 0%, #3a3d42 100%);
+  box-shadow: inset 0 -0.15cqw 0 rgba(255, 255, 255, 0.1);
+}
+
+/* ==========================================================================
+   2. Phone — iPhone Pro default (.mock-phone) & Android (.mock-phone--android)
+   ========================================================================== */
+
+.mock-phone {
+  --w: 290px;
+  position: relative;
+  display: flow-root;
+  flex-shrink: 0;
+  width: var(--w);
+  max-width: 100%;
+  container-type: inline-size;
+  filter:
+    drop-shadow(0 2px 4px rgba(0, 0, 0, 0.08))
+    drop-shadow(0 16px 28px rgba(0, 0, 0, 0.18));
+}
+
+.mock-phone::before {
+  content: "";
+  position: absolute;
+  top: 26cqw;
+  left: -0.7cqw;
+  width: 0.75cqw;
+  height: 7.2cqw;
+  border-radius: 0.5cqw 0 0 0.5cqw;
+  background: #2f2f32;
+  box-shadow:
+    0 12.5cqw 0 0 #2f2f32,
+    0 19cqw 0 0 #2f2f32,
+    0 30cqw 0 0 #2f2f32,
+    0 36.5cqw 0 0 #2f2f32;
+  pointer-events: none;
+}
+
+.mock-phone::after {
+  content: "";
+  position: absolute;
+  top: 41cqw;
+  right: -0.7cqw;
+  width: 0.75cqw;
+  height: 21cqw;
+  border-radius: 0 0.5cqw 0.5cqw 0;
+  background: #2f2f32;
+  pointer-events: none;
+}
+
+.mock-phone--sm {
+  --w: 230px;
+}
+
+.mock-phone--lg {
+  --w: 340px;
+}
+
+.mock-phone__screen {
+  position: relative;
+  margin: 1.4cqw;
+  border: 3.2cqw solid #09090b;
+  border-radius: 15.6cqw;
+  overflow: hidden;
+  background: #0B0F0C;
+  box-shadow:
+    0 0 0 0.2cqw rgba(255, 255, 255, 0.14),
+    0 0 0 1.15cqw #2c2c2f,
+    0 0 0 1.4cqw #464649;
+}
+
+.mock-phone__screen::before {
+  content: "";
+  position: absolute;
+  top: 3.2cqw;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 32cqw;
+  height: 9.5cqw;
+  border-radius: 999px;
+  background: #08080a;
+  box-shadow: inset 0 0 0 0.25cqw rgba(255, 255, 255, 0.06);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.mock-phone__screen img {
+  width: 100%;
+  height: auto;
+}
+
+.mock-phone--android::before {
+  display: none;
+}
+
+.mock-phone--android::after {
+  top: 29cqw;
+  right: -0.7cqw;
+  width: 0.75cqw;
+  height: 11cqw;
+  background: #2b2d30;
+  box-shadow:
+    0 17cqw 0 0 #2b2d30,
+    0 27.5cqw 0 0 #2b2d30;
+}
+
+.mock-phone--android .mock-phone__screen {
+  margin: 0.95cqw;
+  border: 2.6cqw solid #09090b;
+  padding-top: 8cqw;
+  border-radius: 10.05cqw;
+  background: #ffffff;
+  box-shadow:
+    0 0 0 0.2cqw rgba(255, 255, 255, 0.1),
+    0 0 0 0.95cqw #2b2d30;
+}
+
+.mock-phone--android .mock-phone__screen::before {
+  top: 1.9cqw;
+  width: 4.2cqw;
+  height: 4.2cqw;
+  border-radius: 50%;
+  background: #0a0a0c;
+  box-shadow: inset 0 0 0 0.7cqw #16181c;
+}
+
+.mock-phone--android .mock-phone__screen::after {
+  content: "9:41";
+  position: absolute;
+  top: 0;
+  left: 4.8cqw;
+  height: 8cqw;
+  display: flex;
+  align-items: center;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 3.6cqw;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #111111;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.mock-phone--baked .mock-phone__screen {
+  padding-top: 0;
+  background: #0B0F0C;
+}
+
+.mock-phone--baked .mock-phone__screen::before,
+.mock-phone--baked .mock-phone__screen::after {
+  display: none;
+}
+
+/* ==========================================================================
+   3. iPad (.mock-tablet, portrait default, --landscape modifier)
+   ========================================================================== */
+
+.mock-tablet {
+  --w: 440px;
+  position: relative;
+  display: flow-root;
+  flex-shrink: 0;
+  width: var(--w);
+  max-width: 100%;
+  container-type: inline-size;
+  filter:
+    drop-shadow(0 2px 4px rgba(0, 0, 0, 0.08))
+    drop-shadow(0 16px 28px rgba(0, 0, 0, 0.18));
+}
+
+.mock-tablet::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 2.1cqw;
+  transform: translateY(-50%);
+  width: 1cqw;
+  height: 1cqw;
+  border-radius: 50%;
+  background: #1a2028;
+  box-shadow: inset 0 0 0 0.2cqw #08090b;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.mock-tablet::after {
+  content: "";
+  position: absolute;
+  top: -0.45cqw;
+  right: 5.8cqw;
+  width: 5.5cqw;
+  height: 0.5cqw;
+  border-radius: 0.35cqw 0.35cqw 0 0;
+  background: #b8bbc1;
+  pointer-events: none;
+}
+
+.mock-tablet__screen {
+  position: relative;
+  padding: 3.6cqw;
+  border: 0.8cqw solid transparent;
+  border-radius: 5.2cqw;
+  background-image:
+    linear-gradient(#09090b, #09090b),
+    linear-gradient(145deg, #d8dade 0%, #aeb1b7 50%, #cfd2d6 100%);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  box-shadow: inset 0 0 0 0.2cqw rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.mock-tablet__screen > * {
+  display: block;
+  border-radius: 2.4cqw;
+  overflow: hidden;
+}
+
+.mock-tablet__screen img {
+  width: 100%;
+  height: auto;
+  border-radius: 2.4cqw;
+}
+
+.mock-tablet--landscape {
+  --w: 100%;
+  width: var(--w);
+  max-width: 900px;
+}
+
+.mock-tablet--landscape::before {
+  top: 2.15cqw;
+  right: auto;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0.9cqw;
+  height: 0.9cqw;
+}
+
+.mock-tablet--landscape::after {
+  width: 4.5cqw;
+}
+
+.mock-tablet--landscape .mock-tablet__screen {
+  border-radius: 5.2cqw;
+}
+
+/* ==========================================================================
+   4. Browser / App Window (macOS Safari chrome)
+   ========================================================================== */
+
+.mock-browser {
+  width: 100%;
+  max-width: var(--w, 100%);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #d5d8dc;
+  background: #FFFFFF;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08), 0 24px 48px -20px rgba(0, 0, 0, 0.28);
+}
+
+.mock-browser__bar {
+  height: 36px;
+  background: linear-gradient(180deg, #f8f9fa 0%, #eceef1 100%);
+  border-bottom: 1px solid #dcdfe4;
+  display: flex;
+  align-items: center;
+  padding: 0 58px 0 14px;
+  gap: 7px;
+}
+
+.mock-browser__bar i {
+  display: block;
+  flex: 0 0 auto;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ff5f57;
+  box-shadow: inset 0 0 0 0.5px rgba(0, 0, 0, 0.12);
+}
+
+.mock-browser__bar i:nth-child(2) {
+  background: #febc2e;
+}
+
+.mock-browser__bar i:nth-child(3) {
+  background: #28c840;
+}
+
+.mock-browser__bar span {
+  flex: 1;
+  max-width: 360px;
+  margin: 0 auto;
+  padding: 4px 12px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  text-align: center;
+  font-family: var(--sans, 'Geist', system-ui, sans-serif);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.2;
+  color: #525860;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mock-browser__screen {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.mock-browser__screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.section--night .mock-browser,
+.hero--night .mock-browser {
+  border-color: rgba(255, 255, 255, 0.14);
+  background: #1c1e22;
+}
+
+.section--night .mock-browser__bar,
+.hero--night .mock-browser__bar {
+  background: linear-gradient(180deg, #2a2d32 0%, #22252a 100%);
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.section--night .mock-browser__bar i,
+.hero--night .mock-browser__bar i {
+  box-shadow: inset 0 0 0 0.5px rgba(0, 0, 0, 0.25);
+}
+
+.section--night .mock-browser__bar span,
+.hero--night .mock-browser__bar span {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.06);
+  color: #b0b6be;
+}
+
+.section--night .mock-browser__screen,
+.hero--night .mock-browser__screen {
+  background: #121714;
+}
+
+/* ==========================================================================
+   5. Stage composition
+   ========================================================================== */
+
+.mock-stage {
+  position: relative;
+  width: 100%;
+  max-width: 1080px;
+  margin-inline: auto;
+  padding: 0 9% 3%;
+}
+
+.mock-stage > .mock-laptop {
+  position: relative;
+  z-index: 1;
+  margin-inline: auto;
+}
+
+.mock-stage__tablet {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 25%;
+  z-index: 3;
+}
+
+.mock-stage__phone {
+  position: absolute;
+  right: 1%;
+  bottom: 0;
+  width: 17%;
+  z-index: 4;
+}
+
+.mock-stage__tablet .mock-tablet {
+  --w: 240px;
+  width: 100%;
+}
+
+.mock-stage__phone .mock-phone {
+  --w: 170px;
+  width: 100%;
+}
+
+@supports not (width: 1cqw) {
+  .mock-stage__phone .mock-phone__screen {
+    border-radius: 18px;
+  }
+
+  .mock-stage__phone .mock-phone__screen::before {
+    height: 10px;
+    top: 5px;
+  }
+}
+
+.mock-stage--phone-only {
+  padding-left: 0;
+}
+
+@media (max-width: 720px) {
+  .mock-stage {
+    padding-inline: 4%;
+  }
+
+  .mock-stage--phone-only {
+    padding-left: 0;
+    padding-right: 4%;
+  }
+
+  .mock-stage__tablet {
+    display: none;
+  }
+
+  .mock-stage__phone {
+    width: 26%;
+  }
+}
+
+/* ==========================================================================
+   6. Phone group
+   ========================================================================== */
+
+.mock-phones {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 24px;
+  width: 100%;
+  container-type: inline-size;
+}
+
+@media (min-width: 721px) {
+  .mock-phones:has(> .mock-phone:nth-child(3)) {
+    padding-bottom: 20px;
+  }
+}
+
+.mock-phones > .mock-phone:first-child:nth-last-child(3),
+.mock-phones > .mock-phone:nth-child(3):last-child {
+  --w: 260px;
+  transform: translateY(20px);
+}
+
+.mock-phones > .mock-phone:nth-child(2):nth-last-child(2) {
+  --w: 320px;
+  position: relative;
+  z-index: 2;
+}
+
+.mock-phones > .mock-phone:first-child:nth-last-child(2),
+.mock-phones > .mock-phone:nth-child(2):last-child {
+  --w: 290px;
+}
+
+@supports (width: 1cqw) {
+  @media (min-width: 721px) {
+    .mock-phones > .mock-phone:first-child:nth-last-child(3),
+    .mock-phones > .mock-phone:nth-child(3):last-child {
+      --w: min(260px, 28cqw);
+    }
+
+    .mock-phones > .mock-phone:nth-child(2):nth-last-child(2) {
+      --w: min(320px, 34cqw);
+    }
+  }
+
+  .mock-phones > .mock-phone:first-child:nth-last-child(2),
+  .mock-phones > .mock-phone:nth-child(2):last-child {
+    --w: min(290px, 46cqw);
+  }
+}
+
+@media (max-width: 720px) {
+  .mock-phones {
+    gap: 4%;
+    padding-bottom: 0;
+  }
+
+  .mock-phones > .mock-phone:first-child:nth-last-child(3),
+  .mock-phones > .mock-phone:nth-child(3):last-child {
+    display: none;
+  }
+
+  .mock-phones > .mock-phone:first-child:nth-last-child(2),
+  .mock-phones > .mock-phone:nth-child(2):last-child {
+    --w: 46%;
+    width: 46%;
+  }
+
+  @supports (width: 1cqw) {
+    .mock-phones > .mock-phone:first-child:nth-last-child(2),
+    .mock-phones > .mock-phone:nth-child(2):last-child {
+      --w: min(290px, 46cqw);
+      width: var(--w);
+    }
+  }
+}
+
+/* ==========================================================================
+   7. Mock caption
+   ========================================================================== */
+
+.mock-caption {
+  margin: 18px auto 0;
+  text-align: center;
+  font-family: var(--mono, 'Geist Mono', monospace);
+  font-size: 12px;
+  line-height: 1.5;
+  color: #6E7671;
+  max-width: 60ch;
+}
+
+.section--night .mock-caption,
+.hero--night .mock-caption {
+  color: #9AA39E;
+}
+
+/* ==========================================================================
+   Reduced motion
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .mock,
+  .mock * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

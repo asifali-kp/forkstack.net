@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFFFFF">
+<title>Pricing — ForkStack</title>
+<meta name="description" content="ForkStack plans per outlet per year. Every plan includes the POS, the Owner App and the ERP, with unlimited devices and staff.">
+<link rel="canonical" href="https://forkstack.net/pricing/">
+<meta property="og:title" content="Pricing — ForkStack">
+<meta property="og:description" content="ForkStack plans per outlet per year. Every plan includes the POS, the Owner App and the ERP, with unlimited devices and staff.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://forkstack.net/pricing/">
+<meta property="og:image" content="https://forkstack.net/assets/brand/tile-512.png">
+<link rel="icon" href="/assets/brand/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<script>(function(){var r='none';try{var z=Intl.DateTimeFormat().resolvedOptions().timeZone;if(z==='Asia/Kolkata'||z==='Asia/Calcutta')r='in';else if(z==='Asia/Dubai')r='ae'}catch(e){}document.documentElement.setAttribute('data-region',r)})()</script>
+<link rel="stylesheet" href="/styles.css?v=10">
+<link rel="stylesheet" href="/mockups.css?v=10">
+<link rel="stylesheet" href="/pricing/page.css?v=10">
+</head>
+<body>
+
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="logo" href="/" aria-label="ForkStack home"><img class="logo-on-light" src="/assets/brand/logo.svg" width="139" height="32" alt="ForkStack"><img class="logo-on-night" src="/assets/brand/logo-dark.svg" width="139" height="32" alt="" aria-hidden="true"></a>
+    <nav class="main-nav" aria-label="Primary">
+      <div class="nav-dd" data-dd>
+        <button type="button" class="nav-link" aria-expanded="false" data-dd-trigger>Products <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        <div class="nav-panel" data-dd-panel>
+          <a class="nav-product" href="/pos/" data-product="pos"><img src="/assets/brand/products/pos-tile.svg" width="36" height="36" alt=""><span><b>ForkStack POS</b><small>The till, online or not</small></span></a>
+          <a class="nav-product" href="/erp/" data-product="erp"><img src="/assets/brand/products/erp-tile.svg" width="36" height="36" alt=""><span><b>ForkStack ERP</b><small>The back office</small></span></a>
+          <a class="nav-product" href="/forkstack-ai/" data-product="ai"><img src="/assets/brand/products/ai-tile.svg" width="36" height="36" alt=""><span><b>ForkStack AI</b><small>Ask your restaurant a question</small></span></a>
+        </div>
+      </div>
+      <a class="nav-link" href="/pricing/" aria-current="page">Pricing</a>
+      <a class="nav-link" href="/demo/">Demo</a>
+      <a class="nav-link" href="/download/">Download</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn--sm" href="/contact/">Talk to sales</a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-btn><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu hidden><a href="/pos/">POS</a><a href="/erp/">ERP</a><a href="/forkstack-ai/">ForkStack AI</a><a href="/pricing/" aria-current="page">Pricing</a><a href="/demo/">Demo</a><a href="/download/">Download</a><a class="btn" href="/contact/">Talk to sales</a></div>
+</header>
+
+<main>
+
+  <section class="hero pricing-hero">
+    <div class="container">
+      <div class="hero-copy">
+        <h1 class="display">One price per outlet. <span class="tone">Every device included.</span></h1>
+        <p class="lede">POS, Owner App and ERP in every plan. Unlimited devices and staff.</p>
+        <ul class="included pricing-included">
+          <li><img src="/assets/brand/products/pos-tile.svg" width="20" height="20" alt=""><span>POS</span></li>
+          <li><img src="/assets/brand/products/erp-tile.svg" width="20" height="20" alt=""><span>ERP</span></li>
+          <li><img src="/assets/brand/products/ai-tile.svg" width="20" height="20" alt=""><span>Owner App (ForkStack AI)</span></li>
+        </ul>
+        <p class="region-note" data-show-region="priced">Showing prices for <span data-price-text="country"></span>, in <span data-price-text="currencyName"></span>.</p>
+        <p class="region-note" data-show-region="none">Prices are shown to visitors in India and the UAE. Elsewhere, <a href="/contact/">talk to sales</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--rule" data-reveal>
+    <div class="container">
+      <header class="sec-head">
+        <h2 class="h2">Three plans. <span class="tone">Pick by how you serve.</span></h2>
+      </header>
+
+      <div class="plans pricing-plans">
+        <article class="plan">
+          <h3 class="plan-name">Counter</h3>
+          <p class="plan-for">Takeaway, delivery, food trucks, bakeries and counters.</p>
+          <div class="plan-price" data-show-region="priced">
+            <span class="plan-amount"><span class="price-slot" data-price="counter.first"></span></span>
+            <span class="plan-period">first year, per outlet</span>
+            <span class="plan-renew">then <span class="price-slot" data-price="counter.renew"></span> a year to renew</span>
+            <span class="plan-tax" data-price-text="tax"></span>
+          </div>
+          <div class="plan-price" data-show-region="none">
+            <span class="plan-amount plan-amount--quote">Price on request</span>
+            <span class="plan-period">Sold in India and the UAE</span>
+          </div>
+          <ul class="plan-limits">
+            <li>No dine-in tables (counter only)</li>
+            <li>Unlimited devices and staff</li>
+            <li>No AI assistant</li>
+          </ul>
+          <p class="plan-plus">Everything to run a counter:</p>
+          <ul class="checklist">
+            <li>Offline billing, KOT printing and kitchen display</li>
+            <li>Takeaway, delivery and delivery-platform orders</li>
+            <li>Any payment mode, discounts and Pay Later</li>
+            <li>Day close, expenses and GST / VAT summary</li>
+          </ul>
+          <div class="plan-cta">
+            <a class="btn btn--ghost" href="/download/" data-show-region="priced">Start 14-day free trial</a>
+            <a class="btn btn--ghost" href="/contact/" data-show-region="none">Ask for a quote</a>
+          </div>
+        </article>
+
+        <article class="plan">
+          <h3 class="plan-name">Café</h3>
+          <p class="plan-for">Cafés and small dine-in places.</p>
+          <div class="plan-price" data-show-region="priced">
+            <span class="plan-amount"><span class="price-slot" data-price="cafe.first"></span></span>
+            <span class="plan-period">first year, per outlet</span>
+            <span class="plan-renew">then <span class="price-slot" data-price="cafe.renew"></span> a year to renew</span>
+            <span class="plan-tax" data-price-text="tax"></span>
+          </div>
+          <div class="plan-price" data-show-region="none">
+            <span class="plan-amount plan-amount--quote">Price on request</span>
+            <span class="plan-period">Sold in India and the UAE</span>
+          </div>
+          <ul class="plan-limits">
+            <li>Up to 10 dine-in tables</li>
+            <li>Unlimited devices and staff</li>
+            <li>AI assistant: 25 questions a day</li>
+          </ul>
+          <p class="plan-plus">Everything in Counter, plus:</p>
+          <ul class="checklist">
+            <li>Dine-in: floor plan, table orders, split bills</li>
+            <li>Inventory, vendors, purchases, payables and receivables</li>
+            <li>Staff, attendance, payroll and payslips</li>
+            <li>Reports with PDF / CSV export and activity log</li>
+          </ul>
+          <div class="plan-cta">
+            <a class="btn btn--ghost" href="/download/" data-show-region="priced">Start 14-day free trial</a>
+            <a class="btn btn--ghost" href="/contact/" data-show-region="none">Ask for a quote</a>
+          </div>
+        </article>
+
+        <article class="plan plan--featured">
+          <p class="plan-tag">Recommended</p>
+          <h3 class="plan-name">Restaurant</h3>
+          <p class="plan-for">Full-service restaurants, kitchens with production, catering.</p>
+          <div class="plan-price" data-show-region="priced">
+            <span class="plan-amount"><span class="price-slot" data-price="restaurant.first"></span></span>
+            <span class="plan-period">first year, per outlet</span>
+            <span class="plan-renew">then <span class="price-slot" data-price="restaurant.renew"></span> a year to renew</span>
+            <span class="plan-tax" data-price-text="tax"></span>
+          </div>
+          <div class="plan-price" data-show-region="none">
+            <span class="plan-amount plan-amount--quote">Price on request</span>
+            <span class="plan-period">Sold in India and the UAE</span>
+          </div>
+          <ul class="plan-limits">
+            <li>Unlimited dine-in tables</li>
+            <li>Unlimited devices and staff</li>
+            <li>AI assistant: 100 questions a day</li>
+          </ul>
+          <p class="plan-plus">Everything in Café, plus:</p>
+          <ul class="checklist">
+            <li>Recipes and cost per dish</li>
+            <li>Kitchen production, prep planner and bulk orders</li>
+            <li>Accounting: P&amp;L, balance sheet, journals, budgets</li>
+            <li>Stock transfers, events and catering</li>
+          </ul>
+          <div class="plan-cta">
+            <a class="btn btn--brand" href="/download/" data-show-region="priced">Start 14-day free trial</a>
+            <a class="btn btn--brand" href="/contact/" data-show-region="none">Ask for a quote</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="small muted pricing-footnote"><span data-show-region="priced">Prices in <span data-price-text="currencyName"></span>, per outlet. <span data-price-text="taxNote"></span> </span>Hardware — tills, printers and cash drawers — is sold separately.</p>
+    </div>
+  </section>
+
+  <section class="section section--rule" data-reveal>
+    <div class="container">
+      <header class="sec-head">
+        <h2 class="h2">Simple terms. <span class="tone">Annual per outlet, no per-seat fees.</span></h2>
+      </header>
+      <div class="tiles">
+        <article class="tile t-4 pricing-term-tile">
+          <span class="label">01</span>
+          <h3 class="h4">Per outlet, per year</h3>
+          <p class="tile-text">Each outlet buys its own plan; outlets can use different plans.</p>
+        </article>
+        <article class="tile t-4 pricing-term-tile">
+          <span class="label">02</span>
+          <h3 class="h4">First year includes onboarding</h3>
+          <p class="tile-text">Menu import, device setup and staff training — remote or one onsite visit.</p>
+        </article>
+        <article class="tile t-4 pricing-term-tile">
+          <span class="label">03</span>
+          <h3 class="h4">Renewal</h3>
+          <p class="tile-text">Covers the software, updates and support.</p>
+        </article>
+        <article class="tile t-4 pricing-term-tile">
+          <span class="label">04</span>
+          <h3 class="h4">Taxes</h3>
+          <p class="tile-text"><span data-show-region="priced" data-price-text="taxNote"></span><span data-show-region="none">Local taxes are added to the invoice.</span></p>
+        </article>
+        <article class="tile t-4 pricing-term-tile">
+          <span class="label">05</span>
+          <h3 class="h4">Hardware</h3>
+          <p class="tile-text">Tills, printers and cash drawers are sold separately.</p>
+        </article>
+        <article class="tile t-4 pricing-term-tile">
+          <span class="label">06</span>
+          <h3 class="h4">Free trial</h3>
+          <p class="tile-text">14 days with every Restaurant feature. No card needed.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--rule" data-reveal>
+    <div class="container">
+      <header class="sec-head">
+        <h2 class="h2">Everything in each plan. <span class="tone">Yes included, — not included.</span></h2>
+      </header>
+
+      <div class="ui-frame pricing-table-frame">
+        <div class="ui-bar">
+          <span class="ui-bar-title">At a glance</span>
+          <span class="ui-bar-meta">PER OUTLET · ANNUAL</span>
+        </div>
+        <div class="pricing-table-scroll">
+          <table class="table">
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col" class="c">Counter</th>
+                <th scope="col" class="c">Café</th>
+                <th scope="col" class="c is-featured">Restaurant</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Dine-in tables</td>
+                <td class="c">None</td>
+                <td class="c">Up to 10</td>
+                <td class="c is-featured">Unlimited</td>
+              </tr>
+              <tr>
+                <td>Devices</td>
+                <td class="c">Unlimited</td>
+                <td class="c">Unlimited</td>
+                <td class="c is-featured">Unlimited</td>
+              </tr>
+              <tr>
+                <td>Staff accounts</td>
+                <td class="c">Unlimited</td>
+                <td class="c">Unlimited</td>
+                <td class="c is-featured">Unlimited</td>
+              </tr>
+              <tr>
+                <td>AI questions per day</td>
+                <td class="c">None</td>
+                <td class="c">25</td>
+                <td class="c is-featured">100</td>
+              </tr>
+              <tr data-show-region="priced">
+                <td>Per outlet: first year + renewal</td>
+                <td class="c"><span class="price-slot" data-price="counter.first"></span> + <span class="price-slot" data-price="counter.renew"></span></td>
+                <td class="c"><span class="price-slot" data-price="cafe.first"></span> + <span class="price-slot" data-price="cafe.renew"></span></td>
+                <td class="c is-featured"><span class="price-slot" data-price="restaurant.first"></span> + <span class="price-slot" data-price="restaurant.renew"></span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <details class="compare-more">
+        <summary>Full POS comparison</summary>
+        <div class="ui-frame pricing-table-frame">
+          <div class="ui-bar">
+            <span class="ui-bar-title pricing-ui-bar-title"><img src="/assets/brand/products/pos-tile.svg" width="18" height="18" alt="">POS</span>
+            <span class="ui-bar-meta">WINDOWS, MAC, ANDROID, IOS</span>
+          </div>
+          <div class="pricing-table-scroll">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th scope="col">Feature</th>
+                  <th scope="col" class="c">Counter</th>
+                  <th scope="col" class="c">Café</th>
+                  <th scope="col" class="c is-featured">Restaurant</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Billing that works fully offline, with sync when back online</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Kitchen tickets (KOT), thermal printing, multiple printers</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Kitchen display screen (live tickets, mark ready; web and Android)</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Cash drawer auto-open</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Takeaway and delivery orders</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Delivery-platform orders (Swiggy, Zomato, Talabat and more), captured on the main till</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Any payment mode (cash, card, UPI, wallets, split tender)</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Discounts</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Pay Later (credit customers) and collection</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Menu with Half/Full portions, mark items out of stock</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Main till plus unlimited extra devices (waiter phones, tablets)</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Staff PINs, roles and permissions</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Cash and account balances</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Day close with Z report</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Dine-in: floor plan, table orders, move tables, split bills</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c">Up to 10 tables</td>
+                  <td class="c is-featured">Unlimited</td>
+                </tr>
+                <tr>
+                  <td>Customer directory on the billing screen</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Reports (all tabs, PDF/CSV export)</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Activity log (voids, edits, deletions, by staff member)</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Inventory on the till (stock, counts, usage)</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Stock transfers on the till</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Staff salaries and advances on the till</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+
+      <details class="compare-more">
+        <summary>Full Owner App comparison</summary>
+        <div class="ui-frame pricing-table-frame">
+          <div class="ui-bar">
+            <span class="ui-bar-title pricing-ui-bar-title"><img src="/assets/brand/products/ai-tile.svg" width="18" height="18" alt="">Owner App</span>
+            <span class="ui-bar-meta">FORKSTACK AI · ANDROID &amp; IOS</span>
+          </div>
+          <div class="pricing-table-scroll">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th scope="col">Feature</th>
+                  <th scope="col" class="c">Counter</th>
+                  <th scope="col" class="c">Café</th>
+                  <th scope="col" class="c is-featured">Restaurant</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Home (today's figures)</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Sales</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Stock and operations</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Ask (AI assistant)</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c">25 a day</td>
+                  <td class="c is-featured">100 a day</td>
+                </tr>
+                <tr>
+                  <td>Finance and HR (P&amp;L, payroll)</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+
+      <details class="compare-more">
+        <summary>Full ERP comparison</summary>
+        <div class="ui-frame pricing-table-frame">
+          <div class="ui-bar">
+            <span class="ui-bar-title pricing-ui-bar-title"><img src="/assets/brand/products/erp-tile.svg" width="18" height="18" alt="">ERP</span>
+            <span class="ui-bar-meta">BACK OFFICE · IN THE BROWSER</span>
+          </div>
+          <div class="pricing-table-scroll">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th scope="col">Feature</th>
+                  <th scope="col" class="c">Counter</th>
+                  <th scope="col" class="c">Café</th>
+                  <th scope="col" class="c is-featured">Restaurant</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="group-row"><th colspan="4" scope="rowgroup">Core</th></tr>
+                <tr>
+                  <td>Dashboard, Locations, Settings, Activity log</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+
+                <tr class="group-row"><th colspan="4" scope="rowgroup">Sales</th></tr>
+                <tr>
+                  <td>Sales and daily totals</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>POS management (terminals, printers, outlet settings)</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Staff sales</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Customers and order history</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Receipt designer</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+
+                <tr class="group-row"><th colspan="4" scope="rowgroup">Menu &amp; production</th></tr>
+                <tr>
+                  <td>Menu items, prices, variants</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Recipes &amp; costing (cost per dish)</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Kitchen production, finished-food stock</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Prep planner</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Bulk kitchen orders</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+
+                <tr class="group-row"><th colspan="4" scope="rowgroup">Kitchen</th></tr>
+                <tr>
+                  <td>Kitchen dashboard, production ledger, history, kitchen waste</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+
+                <tr class="group-row"><th colspan="4" scope="rowgroup">Financials</th></tr>
+                <tr>
+                  <td>Expenses</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Account balances (cash, bank, UPI)</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>GST / VAT summary</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>End-of-day report downloads</td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Payables (what you owe vendors)</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Receivables (what customers owe you)</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Accounting: P&amp;L, balance sheet, journals, budgets</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+
+                <tr class="group-row"><th colspan="4" scope="rowgroup">Inventory</th></tr>
+                <tr>
+                  <td>Items, stock levels, reorder points</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Daily usage log</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Stock control: counts, reorder suggestions, purchase orders, expiry</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Waste log</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+
+                <tr class="group-row"><th colspan="4" scope="rowgroup">Procurement</th></tr>
+                <tr>
+                  <td>Vendors and vendor payments</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Purchases and goods received</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Stock transfers (store ↔ kitchen ↔ outlet)</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+
+                <tr class="group-row"><th colspan="4" scope="rowgroup">HR</th></tr>
+                <tr>
+                  <td>Staff directory and wages</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Attendance</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Payroll and payslips</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Advances and settlements</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+                <tr>
+                  <td>Manager accounts and outlet assignment</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+
+                <tr class="group-row"><th colspan="4" scope="rowgroup">Events &amp; catering</th></tr>
+                <tr>
+                  <td>Bookings, estimates, invoices, calendar, equipment, menu packages, reports</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+
+                <tr class="group-row"><th colspan="4" scope="rowgroup">AI assistant</th></tr>
+                <tr>
+                  <td>Full-screen assistant chat</td>
+                  <td class="c"><span class="no" aria-label="Not included">—</span></td>
+                  <td class="c"><span class="yes">Yes</span></td>
+                  <td class="c is-featured"><span class="yes">Yes</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="section section--rule" data-reveal>
+    <div class="container">
+      <header class="sec-head">
+        <h2 class="h2">Grow without re-buying. <span class="tone">Upgrade or add outlets anytime.</span></h2>
+      </header>
+      <div class="tiles">
+        <article class="tile t-4 pricing-term-tile">
+          <h3 class="h4">Move up a plan any time</h3>
+          <p class="tile-text">Pay the difference for the remaining months, with all your data kept intact.</p>
+        </article>
+        <article class="tile t-4 pricing-term-tile">
+          <h3 class="h4">More outlets</h3>
+          <p class="tile-text">Each new outlet buys its own plan; one login switches between them.</p>
+        </article>
+        <article class="tile t-4 pricing-term-tile">
+          <h3 class="h4">Groups and chains</h3>
+          <p class="tile-text">Running multiple outlets or a central kitchen? <a class="link" href="/contact/">Talk to us</a> for a custom plan.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--rule" data-reveal>
+    <div class="container">
+      <header class="sec-head">
+        <h2 class="h2">Pricing questions. <span class="tone">Straight answers.</span></h2>
+      </header>
+      <div class="faq pricing-faq">
+        <details>
+          <summary>Is there a free trial?</summary>
+          <div class="faq-a"><p>Yes. 14 days with every Restaurant feature, no card needed.</p></div>
+        </details>
+        <details>
+          <summary>Do you charge per device or per staff member?</summary>
+          <div class="faq-a"><p>No. Every plan includes unlimited devices and staff; you pay per outlet.</p></div>
+        </details>
+        <details>
+          <summary>What does the first-year fee include?</summary>
+          <div class="faq-a"><p>Software for a year plus onboarding: menu import, device setup and staff training.</p></div>
+        </details>
+        <details>
+          <summary>What does renewal cover?</summary>
+          <div class="faq-a"><p>The software, updates and support for another year.</p></div>
+        </details>
+        <details>
+          <summary>Are taxes included?</summary>
+          <div class="faq-a"><p data-show-region="priced" data-price-text="taxAnswer"></p><p data-show-region="none">Local taxes are added to the invoice.</p></div>
+        </details>
+        <details>
+          <summary>Is hardware included?</summary>
+          <div class="faq-a"><p>No, tills, printers and cash drawers are sold separately. ForkStack runs on your existing Windows, Mac, Android or iOS devices.</p></div>
+        </details>
+        <details>
+          <summary>What if I change plans later?</summary>
+          <div class="faq-a"><p>Upgrading unlocks the new screens immediately with your data intact. You pay the difference for the rest of the year.</p></div>
+        </details>
+        <details>
+          <summary>I'm outside India and the UAE.</summary>
+          <div class="faq-a"><p>ForkStack is sold in India and the UAE. Elsewhere, <a href="/contact/">talk to sales</a> for a quote.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" data-reveal>
+    <div class="container">
+      <div class="cta-tile">
+        <div>
+          <h2 class="h2">Try every feature free for 14 days.</h2>
+          <p>No card needed.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--light btn--lg" href="/download/">Start free trial</a>
+          <a class="btn btn--ghost-light btn--lg" href="/demo/">Open the demo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand"><img src="/assets/brand/logo.svg" width="139" height="32" alt="ForkStack"><p>Restaurant software: the till, the back office, and an assistant that answers from both.</p></div>
+      <div class="footer-cols">
+        <div><h4>Products</h4><ul><li><a href="/pos/">POS</a></li><li><a href="/erp/">ERP</a></li><li><a href="/forkstack-ai/">ForkStack AI</a></li><li><a href="/download/">Download</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="/pricing/">Pricing</a></li><li><a href="/demo/">Demo</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="/legal/privacy/">Privacy</a></li><li><a href="/legal/terms/">Terms</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> ForkStack · United Arab Emirates</span></div>
+  </div>
+</footer>
+
+<script src="/site.js?v=10" defer></script>
+</body>
+</html>

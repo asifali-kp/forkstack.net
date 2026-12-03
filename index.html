@@ -3,26 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#FAF8F5">
-<title>ForkStack — AI software for restaurants</title>
-<meta name="description" content="ForkStack builds AI software for restaurants: an assistant that answers from your own data across 43 read-only tools, on top of the till and the back office it runs on.">
+<meta name="theme-color" content="#FFFFFF">
+<title>ForkStack — restaurant POS, kitchen display, back office and AI assistant</title>
+<meta name="description" content="ForkStack runs the till, the kitchen display and the back office on one database, with an assistant that reads all of it.">
 <link rel="canonical" href="https://forkstack.net/">
-<meta property="og:title" content="ForkStack — AI software for restaurants">
-<meta property="og:description" content="Ask your restaurant a question and get an answer built from your own data — with the charts and the figures behind it.">
+<meta property="og:title" content="ForkStack — restaurant POS, kitchen display, back office and AI assistant">
+<meta property="og:description" content="ForkStack runs the till, the kitchen display and the back office on one database, with an assistant that reads all of it.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://forkstack.net/">
 <meta property="og:image" content="https://forkstack.net/assets/brand/tile-512.png">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/assets/brand/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="icon" href="/assets/brand/favicon-16.png" type="image/png" sizes="16x16">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="preload" as="image" href="/assets/screens/app/pos-floor.webp" type="image/webp">
-<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
-<link rel="stylesheet" href="/styles.css?v=20261101l">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<script>(function(){var r='none';try{var z=Intl.DateTimeFormat().resolvedOptions().timeZone;if(z==='Asia/Kolkata'||z==='Asia/Calcutta')r='in';else if(z==='Asia/Dubai')r='ae'}catch(e){}document.documentElement.setAttribute('data-region',r)})()</script>
+<link rel="stylesheet" href="/styles.css?v=10">
+<link rel="stylesheet" href="/mockups.css?v=10">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,349 +37,490 @@
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="/"><img class="logo-on-paper" src="/assets/brand/logo.svg" alt="ForkStack" width="139" height="32"><img class="logo-on-dark" src="/assets/brand/logo-dark.svg" alt="" aria-hidden="true" width="139" height="32"></a>
-    <nav class="nav" aria-label="Primary">
-      <div class="nav-group" data-open="false">
-        <button type="button" aria-expanded="false">Product<svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></button>
-        <div class="nav-menu">
-          <a href="/forkstack-ai/">ForkStack AI<span class="desc">Ask your restaurant a question</span></a>
-          <a href="/erp/">ERP<span class="desc">The back office, with the assistant built in</span></a>
-          <a href="/pos/">POS<span class="desc">The till the numbers come from</span></a>
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="logo" href="/" aria-label="ForkStack home"><img class="logo-on-light" src="/assets/brand/logo.svg" width="139" height="32" alt="ForkStack"><img class="logo-on-night" src="/assets/brand/logo-dark.svg" width="139" height="32" alt="" aria-hidden="true"></a>
+    <nav class="main-nav" aria-label="Primary">
+      <div class="nav-dd" data-dd>
+        <button type="button" class="nav-link" aria-expanded="false" data-dd-trigger>Products <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        <div class="nav-panel" data-dd-panel>
+          <a class="nav-product" href="/pos/" data-product="pos"><img src="/assets/brand/products/pos-tile.svg" width="36" height="36" alt=""><span><b>ForkStack POS</b><small>The till, online or not</small></span></a>
+          <a class="nav-product" href="/erp/" data-product="erp"><img src="/assets/brand/products/erp-tile.svg" width="36" height="36" alt=""><span><b>ForkStack ERP</b><small>The back office</small></span></a>
+          <a class="nav-product" href="/forkstack-ai/" data-product="ai"><img src="/assets/brand/products/ai-tile.svg" width="36" height="36" alt=""><span><b>ForkStack AI</b><small>Ask your restaurant a question</small></span></a>
         </div>
       </div>
-      <a href="/demo/">Demo</a>
-      <a href="/download/">Download</a>
+      <a class="nav-link" href="/pricing/">Pricing</a>
+      <a class="nav-link" href="/demo/">Demo</a>
+      <a class="nav-link" href="/download/">Download</a>
     </nav>
-    <div class="header-cta">
-      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></button>
-      <a class="btn btn-primary btn-sm" href="/contact/">Talk to sales</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Open menu">
-        <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 1h18M0 6h18M0 11h18" stroke="currentColor" stroke-width="1.5"/></svg>
-      </button>
+    <div class="header-actions">
+      <a class="btn btn--sm" href="/contact/">Talk to sales</a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-btn><span></span><span></span></button>
     </div>
   </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu hidden><a href="/pos/">POS</a><a href="/erp/">ERP</a><a href="/forkstack-ai/">ForkStack AI</a><a href="/pricing/">Pricing</a><a href="/demo/">Demo</a><a href="/download/">Download</a><a class="btn" href="/contact/">Talk to sales</a></div>
 </header>
-<div class="mobile-nav" data-open="false">
-  <div class="wrap">
-    <a href="/forkstack-ai/">ForkStack AI</a>
-    <a href="/erp/">ERP</a>
-    <a href="/pos/">POS</a>
-    <a href="/demo/">Demo</a>
-    <a href="/download/">Download</a>
-    <a class="btn btn-primary" href="/contact/">Talk to sales</a>
-  </div>
-</div>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="i-ai" viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 0 1-12.3 7.6L3.5 20.5l1-4.3A8.5 8.5 0 1 1 20.5 12z"/><path d="M12 8l1 2.2 2.2 1-2.2 1-1 2.2-1-2.2-2.2-1 2.2-1z"/></symbol>
-    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 20.5h18"/><path d="M6.5 17V11M12 17V5.5M17.5 17v-4"/></symbol>
-    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3.5 8.5a2 2 0 0 1 2-2h2l1.5-2h6l1.5 2h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.5"/></symbol>
-    <symbol id="i-floor" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
-    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-3-2-3 2-3-2-3 2z"/><path d="M9 8.5h6M9 12.5h6"/></symbol>
-    <symbol id="i-box" viewBox="0 0 24 24"><path d="M20.5 7.5 12 3 3.5 7.5 12 12z"/><path d="M3.5 7.5v9L12 21l8.5-4.5v-9"/><path d="M12 12v9"/></symbol>
-    <symbol id="i-cash" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.01M18 12h.01"/></symbol>
-    <symbol id="i-staff" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8"/><path d="M21.5 20a6.5 6.5 0 0 0-3.8-5.9"/></symbol>
-  </defs>
-</svg>
 
 <main>
 
-  <!-- 1 · Hero. Plays once on load (site.js): the copy rises, then the desk,
-       then the notifications left to right. Without the script it is all simply there. -->
-  <section class="hero" data-hero>
-    <div class="wrap hero-copy">
-      <h1>Ask your restaurant <em>anything.</em></h1>
-      <p class="lead">The till, the kitchen and the back office on one system, with an assistant that answers from all of it in seconds.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary btn-lg" href="/demo/">See the demo</a>
-        <a class="btn btn-secondary btn-lg" href="/contact/">Talk to sales</a>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-copy">
+        <h1 class="display">Billing that never stops. <span class="tone">Answers that add up.</span></h1>
+        <p class="lede">Till, kitchen display, back office and an AI assistant on one database.</p>
+        <div class="btn-row">
+          <a class="btn btn--brand btn--lg" href="/contact/">Book a demo</a>
+          <a class="link" href="/demo/">See it run</a>
+        </div>
       </div>
-      <ul class="hero-facts">
-        <li>Bills through Wi-Fi outages</li>
-        <li>One login for every outlet</li>
-        <li>Windows · macOS · Android · iOS</li>
-      </ul>
-    </div>
 
-    <div class="hero-stage" role="img" aria-label="ForkStack on a laptop showing the floor, a kitchen tablet with the open tickets, and the owner&#8217;s phone with the ForkStack AI assistant">
-      <div class="hero-desk" data-hero-desk>
-        <div class="laptop-mockup">
-          <div class="lid">
-            <div class="screen-frame">
-              <img src="/assets/screens/app/pos-floor.webp" width="1920" height="1200" alt="" fetchpriority="high">
-            </div>
+      <div class="hero-stage" aria-label="Interactive product preview of ForkStack POS">
+        <div class="ui-frame">
+          <div class="ui-bar">
+            <span class="ui-bar-title">ForkStack POS · Main till</span>
+            <span class="ui-bar-meta">FIG 0.1 · TERMINAL 01 · SYNCED</span>
           </div>
-          <div class="base"></div>
-        </div>
-
-        <div class="tablet-mockup hero-tablet">
-          <div class="tablet-screen"><img src="/assets/screens/app/pos-kitchen-tablet.webp" width="1640" height="2360" alt=""></div>
-        </div>
-
-        <div class="phone-mockup is-android hero-phone">
-          <div class="phone-screen"><div class="phone-status ai-status"><span>9:41</span><span class="sig"><i></i><i></i><i></i><i></i><b></b></span></div><img src="/assets/screens/app/ai-assistant-nostatus.webp" width="804" height="1636" alt=""></div>
-        </div>
-      </div>
-      <ul class="hero-feed" aria-label="What happened tonight">
-        <li class="hero-toast"><span class="ic ok">✓</span><div><b>KOT 104 sent</b><small>Table 4 · 3 items · kitchen</small></div></li>
-        <li class="hero-toast"><span class="ic warn">!</span><div><b>Basmati rice is low</b><small>4.0 kg left · reorder at 15 kg</small></div></li>
-        <li class="hero-toast"><span class="ic ok">₹</span><div><b>₹&nbsp;577.50 settled</b><small>₹&nbsp;300.00 cash · ₹&nbsp;277.50 card</small></div></li>
-        <li class="hero-toast"><span class="ic sync">↻</span><div><b>Back online</b><small>3 offline bills synced</small></div></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="hero-proof">
-    <div class="wrap">
-      <!-- Proof Stats Row -->
-      <div class="stat-row">
-        <div><div class="figure">43</div><div class="label">AI tools on your live data</div></div>
-        <div><div class="figure">4</div><div class="label">Connected products, 1 login</div></div>
-        <div><div class="figure">5</div><div class="label">Platforms, 1 unified database</div></div>
-        <div><div class="figure">∞</div><div class="label">Staff accounts on every till</div></div>
-      </div>
-
-      <!-- Platform Compatibility Bar -->
-      <div class="plat-bar">
-        <span class="plat-tag">Built for all your venue hardware</span>
-        <div class="plat-cards">
-          <div class="plat-card"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.902-1.802"/></svg>Windows</div>
-          <div class="plat-card"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.63-.77 1.06-1.85.94-2.93-1 .04-2.15.66-2.82 1.43-.59.67-1.11 1.76-.97 2.82 1.11.09 2.22-.55 2.85-1.32z"/></svg>macOS</div>
-          <div class="plat-card"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5896 8.3534 13.8565 8 12 8s-3.5896.3534-5.1368.9497L4.8409 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/></svg>Android</div>
-          <div class="plat-card"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.63-.77 1.06-1.85.94-2.93-1 .04-2.15.66-2.82 1.43-.59.67-1.11 1.76-.97 2.82 1.11.09 2.22-.55 2.85-1.32z"/></svg>iOS</div>
-          <div class="plat-card"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Web</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-
-  <!-- 2 · The Four Connected Products -->
-  <section class="hairline-top">
-    <div class="wrap">
-      <div class="split">
-        <div class="col-6">
-          <p class="eyebrow">The Suite</p>
-          <h2>The software underneath the answers.</h2>
-        </div>
-        <div class="col-6 pad-top">
-          <p class="muted">An AI assistant is only as truthful as the system that records the service. One unified database, one login, four specialized surfaces.</p>
-        </div>
-      </div>
-
-      <div class="showcase-grid">
-        <!-- Product 1: POS -->
-        <article class="showcase-card">
-          <div class="card-head">
-            <span class="badge badge-accent">The Till</span>
-            <h3 style="margin-top:8px">ForkStack POS</h3>
-            <p>Floor plans, KOT tickets, split tenders, and lightning-fast billing.</p>
-          </div>
-          <div class="showcase-media">
-            <div class="laptop-mockup">
-              <div class="lid">
-                <div class="screen-frame">
-                  <img loading="lazy" src="/assets/screens/app/pos-floor.webp" width="1920" height="1200" alt="ForkStack POS floor: twelve tables across three areas, five occupied with running bills and one bill printed and due">
+          <div class="hero-pos">
+            <div class="hero-floor">
+              <div class="hero-floor-head">
+                <div class="ui-seg" aria-hidden="true">
+                  <span class="is-active">Main hall</span>
+                  <span>Terrace</span>
+                  <span>Bar</span>
+                </div>
+                <span class="label">5 / 12 tables occupied</span>
+              </div>
+              <div class="ui-table-grid">
+                <div class="ui-table is-occupied">
+                  <div class="ui-table-top"><span class="ui-table-id">T1</span><span class="ui-table-state">Running</span></div>
+                  <span class="ui-table-amt">₹840</span>
+                </div>
+                <div class="ui-table is-occupied">
+                  <div class="ui-table-top"><span class="ui-table-id">T2</span><span class="ui-table-state">Running</span></div>
+                  <span class="ui-table-amt">₹1,240</span>
+                </div>
+                <div class="ui-table">
+                  <div class="ui-table-top"><span class="ui-table-id">T3</span><span class="ui-table-state">Free</span></div>
+                  <span class="ui-table-amt muted">—</span>
+                </div>
+                <div class="ui-table is-printed">
+                  <div class="ui-table-top"><span class="ui-table-id">T4</span><span class="ui-table-state">Bill printed</span></div>
+                  <span class="ui-table-amt">₹1,155</span>
+                </div>
+                <div class="ui-table">
+                  <div class="ui-table-top"><span class="ui-table-id">T5</span><span class="ui-table-state">Free</span></div>
+                  <span class="ui-table-amt muted">—</span>
+                </div>
+                <div class="ui-table">
+                  <div class="ui-table-top"><span class="ui-table-id">T6</span><span class="ui-table-state">Free</span></div>
+                  <span class="ui-table-amt muted">—</span>
+                </div>
+                <div class="ui-table is-occupied">
+                  <div class="ui-table-top"><span class="ui-table-id">T7</span><span class="ui-table-state">Running</span></div>
+                  <span class="ui-table-amt">₹680</span>
+                </div>
+                <div class="ui-table">
+                  <div class="ui-table-top"><span class="ui-table-id">T8</span><span class="ui-table-state">Free</span></div>
+                  <span class="ui-table-amt muted">—</span>
+                </div>
+                <div class="ui-table">
+                  <div class="ui-table-top"><span class="ui-table-id">T9</span><span class="ui-table-state">Free</span></div>
+                  <span class="ui-table-amt muted">—</span>
+                </div>
+                <div class="ui-table is-occupied">
+                  <div class="ui-table-top"><span class="ui-table-id">T10</span><span class="ui-table-state">Running</span></div>
+                  <span class="ui-table-amt">₹1,490</span>
+                </div>
+                <div class="ui-table">
+                  <div class="ui-table-top"><span class="ui-table-id">T11</span><span class="ui-table-state">Free</span></div>
+                  <span class="ui-table-amt muted">—</span>
+                </div>
+                <div class="ui-table">
+                  <div class="ui-table-top"><span class="ui-table-id">T12</span><span class="ui-table-state">Free</span></div>
+                  <span class="ui-table-amt muted">—</span>
                 </div>
               </div>
-              <div class="base"></div>
-            </div>
-          </div>
-          <ul class="factlist">
-            <li>Multi-floor tables &amp; running totals</li>
-            <li>One-tap split bills &amp; tender mixing</li>
-            <li>Full offline billing resilience</li>
-          </ul>
-          <div class="card-footer">
-            <span class="plat-badge">Windows · macOS · Android · iOS</span>
-            <a class="link-arrow" href="/pos/">Explore POS</a>
-          </div>
-        </article>
-
-        <!-- Product 2: KDS -->
-        <article class="showcase-card">
-          <div class="card-head">
-            <span class="badge">Kitchen</span>
-            <h3 style="margin-top:8px">Kitchen Display System</h3>
-            <p>Real-time order tickets grouped by KOT round with prep timers.</p>
-          </div>
-          <div class="showcase-media">
-            <div class="tablet-mockup">
-              <div class="tablet-screen"><img loading="lazy" src="/assets/screens/app/pos-kitchen-tablet.webp" width="1640" height="2360" alt="ForkStack kitchen display on a tablet: six tickets, the oldest 54 minutes in"></div>
-            </div>
-          </div>
-          <ul class="factlist">
-            <li>Live tickets grouped by KOT round</li>
-            <li>Color-coded elapsed preparation timers</li>
-            <li>One-tap pass clearance to server</li>
-          </ul>
-          <div class="card-footer">
-            <span class="plat-badge">iPad · Android Tablets · Browser</span>
-            <a class="link-arrow" href="/pos/">Explore KDS</a>
-          </div>
-        </article>
-
-        <!-- Product 3: ForkStack AI -->
-        <article class="showcase-card">
-          <div class="card-head">
-            <span class="badge badge-accent">Mobile AI</span>
-            <h3 style="margin-top:8px">ForkStack AI</h3>
-            <p>Live sales pulse, food cost alerts, and the conversational AI assistant.</p>
-          </div>
-          <div class="showcase-media">
-            <div class="phone-mockup">
-              <img loading="lazy" src="/assets/screens/app/ai-dashboard.webp" width="804" height="1748" alt="ForkStack AI dashboard on iPhone: revenue so far today, bills, and what needs attention">
-            </div>
-          </div>
-          <ul class="factlist">
-            <li>43 read-only tools answering from live data</li>
-            <li>Real-time revenue, peak hours &amp; voids</li>
-            <li>Multi-outlet switcher for group owners</li>
-          </ul>
-          <div class="card-footer">
-            <span class="plat-badge">iOS &amp; Android</span>
-            <a class="link-arrow" href="/forkstack-ai/">Explore ForkStack AI</a>
-          </div>
-        </article>
-
-        <!-- Product 4: ERP -->
-        <article class="showcase-card">
-          <div class="card-head">
-            <span class="badge">Back Office</span>
-            <h3 style="margin-top:8px">ForkStack ERP</h3>
-            <p>Complete back office: inventory recipes, procurement, payroll, and day close.</p>
-          </div>
-          <div class="showcase-media">
-            <div class="laptop-mockup">
-              <div class="lid">
-                <div class="screen-frame">
-                  <img loading="lazy" src="/assets/screens/app/erp-dashboard.webp" width="1920" height="1200" alt="ForkStack ERP dashboard: revenue today, inventory value, low stock and a seven-day revenue trend">
+              <div class="hero-takeaway">
+                <div class="hero-takeaway-head">
+                  <span class="label">Takeaway &amp; delivery</span>
+                  <span class="label">2 active</span>
+                </div>
+                <div class="hero-takeaway-list">
+                  <div class="hero-order-chip">#18 · Takeaway · ₹903.00 · 6m</div>
+                  <div class="hero-order-chip">#19 · Delivery · ₹460.00 · 2m</div>
                 </div>
               </div>
-              <div class="base"></div>
+              <div class="hero-floor-status">
+                <span><span class="hero-status-dot" aria-hidden="true"></span>KOT PRINTER · KITCHEN · ONLINE</span>
+                <span><span class="hero-status-dot" aria-hidden="true"></span>BILL PRINTER · COUNTER · ONLINE</span>
+              </div>
+            </div>
+
+            <div class="hero-bill-pane">
+              <div class="ui-bill">
+                <div class="ui-bill-head">
+                  <div>
+                    <strong>Table T4</strong>
+                    <span class="small muted"> · Dine-in</span>
+                  </div>
+                  <span class="ui-pill-status is-warn">Bill printed</span>
+                </div>
+                <div class="ui-bill-items">
+                  <div class="ui-row"><span class="ui-row-l"><span class="ui-qty">2×</span><span>Butter chicken</span></span><span class="ui-amt">₹640.00</span></div>
+                  <div class="ui-row"><span class="ui-row-l"><span class="ui-qty">3×</span><span>Garlic naan</span></span><span class="ui-amt">₹180.00</span></div>
+                  <div class="ui-row"><span class="ui-row-l"><span class="ui-qty">1×</span><span>Mango lassi</span></span><span class="ui-amt">₹120.00</span></div>
+                  <div class="ui-row"><span class="ui-row-l"><span class="ui-qty">1×</span><span>Jeera rice</span></span><span class="ui-amt">₹160.00</span></div>
+                </div>
+                <div class="ui-bill-totals">
+                  <div style="display:flex;justify-content:space-between"><span>Subtotal</span><span class="ui-amt">₹1,100.00</span></div>
+                  <div style="display:flex;justify-content:space-between"><span>GST 5%</span><span class="ui-amt">₹55.00</span></div>
+                  <div class="ui-bill-total"><span>Total</span><span class="ui-amt">₹1,155.00</span></div>
+                </div>
+                <div class="ui-bill-tenders">
+                  <div><span>Cash</span><span class="ui-amt">₹300.00</span></div>
+                  <div><span>Card</span><span class="ui-amt">₹855.00</span></div>
+                </div>
+                <div class="ui-btn ui-btn--ink" style="width:100%" aria-hidden="true">Settle ₹1,155.00</div>
+              </div>
             </div>
           </div>
-          <ul class="factlist">
-            <li>Recipe-to-ingredient stock deduction</li>
-            <li>Blind cash drawer reconciliation</li>
-            <li>Vendor purchases &amp; staff payroll runs</li>
-          </ul>
-          <div class="card-footer">
-            <span class="plat-badge">Windows · macOS · Browser</span>
-            <a class="link-arrow" href="/erp/">Explore ERP</a>
+        </div>
+
+        <div class="hero-kot-slot">
+          <div class="ui-kot" data-hero-kot>
+            <div class="ui-kot-head">
+              <span>KOT 105 · T7</span>
+              <span>21:14</span>
+            </div>
+            <ul class="ui-kot-list">
+              <li><span>1× Tandoori platter</span><span class="muted">Grill</span></li>
+              <li><span>2× Garlic naan</span><span class="muted">Tandoor</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticker" data-ticker>
+        <div class="ticker-live">
+          <span class="ticker-dot" aria-hidden="true"></span>
+          <span>DEMO RESTAURANT · TONIGHT</span>
+        </div>
+        <div class="ticker-items">
+          <span>BILLS <b data-ticker-bills>41</b></span>
+          <span class="ticker-sep" aria-hidden="true">·</span>
+          <span>KOTS <b data-ticker-kots>118</b></span>
+          <span class="ticker-sep" aria-hidden="true">·</span>
+          <span>REVENUE <b data-ticker-revenue>₹38,420</b></span>
+          <span class="ticker-sep" aria-hidden="true">·</span>
+          <span>OFFLINE BILLS SYNCED <b>3/3</b></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--rule" data-reveal>
+    <div class="container">
+      <header class="sec-head">
+        <h2 class="h2">Four apps. <span class="tone">One database.</span></h2>
+      </header>
+
+      <div class="tiles">
+        <article class="tile t-7" data-product="pos">
+          <div class="tile-head">
+            <div class="tile-title-row">
+              <img class="tile-mark" src="/assets/brand/products/pos-small.svg" width="24" height="24" alt="">
+              <h3 class="tile-title">ForkStack POS</h3>
+            </div>
+            <p class="tile-text">Bill fast. Split any tender.</p>
+            <a class="link" href="/pos/">POS</a>
+          </div>
+          <div class="tile-stage">
+            <div class="ui-frame">
+              <div class="ui-bar">
+                <span class="ui-bar-title">Till 1 · Order cart</span>
+                <span class="ui-bar-meta">SPLIT TENDER</span>
+              </div>
+              <div style="padding:14px;display:grid;gap:12px">
+                <div class="ui-bill-items">
+                  <div class="ui-row"><span class="ui-row-l"><span class="ui-qty">1×</span><span>Paneer tikka</span></span><span class="ui-amt">₹280.00</span></div>
+                  <div class="ui-row"><span class="ui-row-l"><span class="ui-qty">2×</span><span>Butter naan</span></span><span class="ui-amt">₹120.00</span></div>
+                  <div class="ui-row"><span class="ui-row-l"><span class="ui-qty">1×</span><span>Masala chai</span></span><span class="ui-amt">₹150.00</span></div>
+                </div>
+                <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid var(--line);padding-top:10px">
+                  <div class="ui-seg" aria-hidden="true">
+                    <span class="is-active">Cash</span>
+                    <span class="is-active">Card</span>
+                    <span>UPI</span>
+                  </div>
+                  <span class="ui-amt" style="font-weight:600">Total ₹577.50</span>
+                </div>
+                <div class="ui-bill-tenders">
+                  <div><span>Cash</span><span class="ui-amt">₹300.00</span></div>
+                  <div><span>Card</span><span class="ui-amt">₹277.50</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile t-5" data-product="pos">
+          <div class="tile-head">
+            <div class="tile-title-row">
+              <img class="tile-mark" src="/assets/brand/products/pos-small.svg" width="24" height="24" alt="">
+              <h3 class="tile-title">Kitchen display</h3>
+            </div>
+            <p class="tile-text">Every KOT, timed by round.</p>
+            <a class="link" href="/pos/">Kitchen display</a>
+          </div>
+          <div class="tile-stage">
+            <div class="ui-frame">
+              <div class="ui-bar">
+                <span class="ui-bar-title">Kitchen display</span>
+                <span class="ui-bar-meta">6 OPEN ROUNDS</span>
+              </div>
+              <div class="ui-kds-cols">
+                <div class="ui-kds-col">
+                  <div class="ui-kds-top"><span>KOT 104 · T4</span><span class="ui-pill-status">04:12</span></div>
+                  <span>2× Butter chicken</span>
+                  <span>3× Garlic naan</span>
+                </div>
+                <div class="ui-kds-col is-warn">
+                  <div class="ui-kds-top"><span>KOT 102 · T2</span><span class="ui-pill-status is-warn">09:40</span></div>
+                  <span>1× Dal makhani</span>
+                  <span>2× Laccha paratha</span>
+                </div>
+                <div class="ui-kds-col">
+                  <div class="ui-kds-top"><span>KOT 105 · T7</span><span class="ui-pill-status is-ok">01:05</span></div>
+                  <span>1× Tandoori platter</span>
+                  <span>2× Garlic naan</span>
+                </div>
+                <div class="ui-kds-col">
+                  <div class="ui-kds-top"><span>KOT 106 · T9</span><span class="ui-pill-status">03:20</span></div>
+                  <span>1× Paneer tikka</span>
+                  <span>2× Butter naan</span>
+                </div>
+                <div class="ui-kds-col">
+                  <div class="ui-kds-top"><span>KOT 107 · T1</span><span class="ui-pill-status is-ok">00:45</span></div>
+                  <span>2× Masala chai</span>
+                  <span>1× Jeera rice</span>
+                </div>
+                <div class="ui-kds-col is-warn">
+                  <div class="ui-kds-top"><span>KOT 108 · Takeaway #18</span><span class="ui-pill-status is-warn">06:10</span></div>
+                  <span>1× Chicken biryani</span>
+                  <span>1× Mango lassi</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile t-5" data-product="ai">
+          <div class="tile-head">
+            <div class="tile-title-row">
+              <img class="tile-mark" src="/assets/brand/products/ai-small.svg" width="24" height="24" alt="">
+              <h3 class="tile-title">ForkStack AI</h3>
+            </div>
+            <p class="tile-text">Ask. Get the figures.</p>
+            <a class="link" href="/forkstack-ai/">ForkStack AI</a>
+          </div>
+          <div class="tile-stage">
+            <div class="ui-frame">
+              <div class="ui-bar">
+                <span class="ui-bar-title">ForkStack AI</span>
+                <span class="ui-bar-meta">OWNER APP</span>
+              </div>
+              <div class="ui-chat">
+                <div class="ui-msg ui-msg--user">How did we do today?</div>
+                <div class="ui-msg ui-msg--ai">
+                  <p>Revenue so far today is <strong>₹6,111</strong> from 7 bills, an average of <strong>₹873</strong> a bill.</p>
+                  <div class="ui-chart" aria-hidden="true">
+                    <div class="ui-chart-bar" style="height:42%"></div>
+                    <div class="ui-chart-bar" style="height:58%"></div>
+                    <div class="ui-chart-bar" style="height:50%"></div>
+                    <div class="ui-chart-bar" style="height:74%"></div>
+                    <div class="ui-chart-bar" style="height:64%"></div>
+                    <div class="ui-chart-bar" style="height:82%"></div>
+                    <div class="ui-chart-bar is-hi" style="height:96%"></div>
+                  </div>
+                </div>
+                <div class="ui-msg ui-msg--user">What is running low?</div>
+                <div class="ui-msg ui-msg--ai">
+                  <p>3 items are below reorder. Lowest: <strong>Basmati rice, 4.0 kg</strong>.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile t-7" data-product="erp">
+          <div class="tile-head">
+            <div class="tile-title-row">
+              <img class="tile-mark" src="/assets/brand/products/erp-small.svg" width="24" height="24" alt="">
+              <h3 class="tile-title">ForkStack ERP</h3>
+            </div>
+            <p class="tile-text">Stock, purchasing, payroll, day close.</p>
+            <a class="link" href="/erp/">ERP</a>
+          </div>
+          <div class="tile-stage">
+            <div class="ui-frame">
+              <div class="ui-bar">
+                <span class="ui-bar-title">Stock · Central kitchen</span>
+                <span class="ui-bar-meta">2 ITEMS LOW</span>
+              </div>
+              <table class="ui-stock-table">
+                <thead>
+                  <tr><th>Ingredient</th><th>On hand</th><th>Reorder at</th><th>Status</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Basmati rice</td><td class="ui-amt">4.0 kg</td><td class="ui-amt muted">15 kg</td><td><span class="ui-pill-status is-warn">Low</span></td></tr>
+                  <tr><td>Paneer</td><td class="ui-amt">6.5 kg</td><td class="ui-amt muted">4 kg</td><td><span class="ui-pill-status is-ok">OK</span></td></tr>
+                  <tr><td>Cooking oil</td><td class="ui-amt">12 L</td><td class="ui-amt muted">8 L</td><td><span class="ui-pill-status is-ok">OK</span></td></tr>
+                  <tr><td>Onions</td><td class="ui-amt">3 kg</td><td class="ui-amt muted">10 kg</td><td><span class="ui-pill-status is-warn">Low</span></td></tr>
+                </tbody>
+              </table>
+              <div class="ui-stock-foot">
+                <span class="small muted">2 ingredients below reorder</span>
+                <span class="ui-btn ui-btn--ink" aria-hidden="true">Create purchase order</span>
+              </div>
+            </div>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- 3 · Features Grid (Brochure Style) -->
-  <section class="hairline-top" style="background:var(--paper-elevated)">
-    <div class="wrap">
-      <div class="narrow stack">
-        <p class="eyebrow eyebrow-accent">Features</p>
-        <h2>AI at the core. Every station covered.</h2>
-        <p class="muted">Engineered for restaurant operations — from standalone quick-serve counters to multi-concept dining groups.</p>
+  <section class="section section--rule" data-reveal>
+    <div class="container">
+      <div class="devices-split">
+        <div>
+          <h2 class="h2">Runs on what you already have. <span class="tone">One login on each.</span></h2>
+          <p class="devices-lede">Install the till on a Windows PC, Mac, Linux box, Android tablet or iPhone. The back office runs on the same machines.</p>
+          <ul class="facts">
+            <li>WINDOWS · MACOS · LINUX</li>
+            <li>ANDROID · IOS</li>
+            <li>ONE DATABASE, EVERY DEVICE</li>
+          </ul>
+          <p class="devices-more"><a class="link" href="/download/">All downloads</a></p>
+        </div>
+        <div class="tile devices-stage">
+          <figure class="mock mock-laptop devices-laptop" style="--w:600px"><div class="mock-laptop__lid"><div class="mock-laptop__screen"><img loading="lazy" decoding="async" src="/assets/screens/app/erp-dashboard.webp" width="1920" height="1200" alt="ForkStack ERP dashboard with today's revenue and a seven-day trend."></div></div><div class="mock-laptop__base"></div></figure>
+          <figure class="mock mock-tablet devices-tablet" style="--w:210px"><div class="mock-tablet__screen"><img loading="lazy" decoding="async" src="/assets/screens/app/pos-kitchen-tablet.webp" width="1390" height="2000" alt="ForkStack kitchen display on an iPad."></div></figure>
+          <figure class="mock mock-phone mock-phone--android devices-phone" style="--w:150px"><div class="mock-phone__screen"><img loading="lazy" decoding="async" src="/assets/screens/app/pos-floor-phone.webp" width="780" height="1594" alt="ForkStack POS floor plan on a phone."></div></figure>
+        </div>
       </div>
-
-      <ul class="feats-grid">
-        <li class="feat-item">
-          <span class="feat-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><use href="#i-ai"/></svg></span>
-          <div class="feat-content">
-            <h3>AI assistant<span class="ai-tag">AI</span></h3>
-            <p>Ask in plain English about sales, stock levels, and staff performance across 43 read-only tools.</p>
-          </div>
-        </li>
-        <li class="feat-item">
-          <span class="feat-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><use href="#i-floor"/></svg></span>
-          <div class="feat-content">
-            <h3>Tables &amp; orders</h3>
-            <p>Multi-floor maps, live occupancy, elapsed table timers, KOT rounds, and itemized split bills.</p>
-          </div>
-        </li>
-        <li class="feat-item">
-          <span class="feat-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><use href="#i-chart"/></svg></span>
-          <div class="feat-content">
-            <h3>Owner live dashboard<span class="ai-tag">AI</span></h3>
-            <p>Real-time revenue pulse, peak hours, top-selling items, and margin analysis on your phone.</p>
-          </div>
-        </li>
-        <li class="feat-item">
-          <span class="feat-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><use href="#i-ticket"/></svg></span>
-          <div class="feat-content">
-            <h3>Kitchen display (KDS)</h3>
-            <p>Live order queue grouped by KOT round, elapsed prep timers, and one-tap order ready pass.</p>
-          </div>
-        </li>
-        <li class="feat-item">
-          <span class="feat-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><use href="#i-camera"/></svg></span>
-          <div class="feat-content">
-            <h3>Menu from a photo<span class="ai-tag">AI</span></h3>
-            <p>Snap a photo of your printed menu and AI parses categories, dishes, and variants in seconds.</p>
-          </div>
-        </li>
-        <li class="feat-item">
-          <span class="feat-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><use href="#i-box"/></svg></span>
-          <div class="feat-content">
-            <h3>Menu &amp; stock deduction</h3>
-            <p>Recipe-to-ingredient mapping so every billed sale instantly deducts pantry inventory.</p>
-          </div>
-        </li>
-        <li class="feat-item">
-          <span class="feat-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><use href="#i-cash"/></svg></span>
-          <div class="feat-content">
-            <h3>Cash-up &amp; split tenders</h3>
-            <p>Cash, card, UPI, and delivery portals tracked independently all the way to the Z report.</p>
-          </div>
-        </li>
-        <li class="feat-item">
-          <span class="feat-icon"><svg fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><use href="#i-staff"/></svg></span>
-          <div class="feat-content">
-            <h3>Staff &amp; payroll</h3>
-            <p>4-digit quick PIN logins, shift attendance, monthly payroll calculation, and payslip generation.</p>
-          </div>
-        </li>
-      </ul>
     </div>
   </section>
 
-  <!-- 4 · Offline Resilience & Data Integrity -->
-  <section class="hairline-top">
-    <div class="wrap">
-      <div class="split">
-        <div class="col-5 stack-lg">
-          <p class="eyebrow">Offline resilience</p>
-          <h2>The till never stops billing.</h2>
-          <p class="muted">When internet drops, table billing, KOT rounds, and printer queues keep running locally on the device. Orders queue in an outbox and synchronize automatically once connection returns.</p>
-          <p><a class="link-arrow" href="/pos/#offline">How the sync protocol works</a></p>
-        </div>
-        <div class="col-7 pad-top">
-          <ul class="grid-facts">
-            <li><span class="k">Nothing settles twice</span><span class="v">Every mutation carries a device-generated id, applied exactly once by the server.</span></li>
-            <li><span class="k">Tenders never netted</span><span class="v">Cash, card, and delivery portals keep their individual line directly to the audit report.</span></li>
-            <li><span class="k">One business day</span><span class="v">Venues closing past midnight get one consolidated drawer and close, never split across two days.</span></li>
-            <li><span class="k">Driverless thermal printing</span><span class="v">Direct raw TCP communication to port 9100 without OS drivers or print spooler crashes.</span></li>
+  <section class="section section--rule" id="offline" data-reveal>
+    <div class="container">
+      <div class="split split--top">
+        <div>
+          <h2 class="h2">Internet down? <span class="tone">Keep billing.</span></h2>
+          <p style="margin-top:18px">Bills queue on the till and sync the moment it&#8217;s back.</p>
+          <ul class="facts">
+            <li>NOTHING SETTLES TWICE</li>
+            <li>TENDERS NEVER NETTED</li>
           </ul>
         </div>
+        <div>
+          <div class="offline-sim" data-offline-sim data-js-only>
+            <div class="sim-head">
+              <div class="sim-head-left">
+                <span class="sim-till">Till 1</span>
+                <span class="sim-status" data-sim-status>Online</span>
+              </div>
+              <button type="button" class="switch" role="switch" aria-checked="true" data-sim-toggle><span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>Internet</button>
+            </div>
+            <ol class="sim-log" data-sim-log aria-live="polite"></ol>
+            <div class="sim-foot">
+              <button type="button" class="btn btn--ghost btn--sm" data-sim-bill>Settle a bill</button>
+              <span class="sim-outbox" data-sim-outbox></span>
+            </div>
+          </div>
+          <p class="small muted" style="margin-top:10px" data-js-only>Switch the internet off and settle a few bills.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 5 · Close CTA -->
-  <section class="dark">
-    <div class="wrap split" style="align-items:center">
-      <div class="col-7 stack">
-        <h2>See it run before you decide.</h2>
-        <p class="muted">Twenty-five real screens, first order to day close. No sign-up, no video.</p>
+  <section class="section section--rule" data-product="ai" data-reveal>
+    <div class="container">
+      <div class="ask ask--split" data-ask>
+        <div class="ask-side">
+          <h2 class="h2">Ask your numbers. <span class="tone">Plain words in, figures out.</span></h2>
+          <div class="ask-chips" role="group" aria-label="Sample questions">
+            <button type="button" class="chip" data-ask-q="today" aria-pressed="true">How did we do today?</button>
+            <button type="button" class="chip" data-ask-q="stock" aria-pressed="false">What is running low?</button>
+            <button type="button" class="chip" data-ask-q="open" aria-pressed="false">Which bills are still open?</button>
+            <button type="button" class="chip" data-ask-q="tender" aria-pressed="false">How was the last bill paid?</button>
+          </div>
+          <p class="ask-note">Sample answers from the demo restaurant; in the app, every figure comes from your own data.</p>
+          <p class="ask-more"><a class="link" href="/forkstack-ai/">More about ForkStack AI</a></p>
+        </div>
+        <div class="ask-window">
+          <div class="ui-bar">
+            <span class="ui-bar-title">ForkStack AI · Demo outlet</span>
+            <span class="ui-bar-meta">43 READ-ONLY TOOLS</span>
+          </div>
+          <div class="ask-body">
+            <div class="ask-bubble ask-user" data-ask-current data-js-only>How did we do today?</div>
+            <div class="ask-typing" data-ask-typing data-js-only hidden><span></span><span></span><span></span></div>
+            <div class="ask-answer is-active" data-ask-a="today" aria-live="polite"><h3 class="ask-title">How did we do today?</h3><p>Revenue so far today is ₹6,111 from 7 bills, an average of ₹873 a bill.</p><div class="ask-stats"><div><span class="k">Revenue</span><span class="v">₹6,111</span></div><div><span class="k">Bills</span><span class="v">7</span></div><div><span class="k">Average bill</span><span class="v">₹873</span></div></div></div>
+            <div class="ask-answer" data-ask-a="stock"><h3 class="ask-title">What is running low?</h3><p>3 items are below their reorder level. The lowest is basmati rice.</p><ul class="ask-list"><li><span>Basmati rice</span><span class="mono">4.0 kg · reorder at 15 kg</span></li></ul></div>
+            <div class="ask-answer" data-ask-a="open"><h3 class="ask-title">Which bills are still open?</h3><p>5 bills are open and not settled yet. Each one is listed with its table, its total and how long it has been running.</p></div>
+            <div class="ask-answer" data-ask-a="tender"><h3 class="ask-title">How was the last bill paid?</h3><p>The last bill settled for ₹577.50: ₹300.00 in cash and ₹277.50 by card. Each tender stays on its own line all the way to the cash-up.</p></div>
+          </div>
+        </div>
       </div>
-      <div class="col-5">
-        <div class="btn-row btn-row-end">
-          <a class="btn btn-primary" href="/demo/">Open the demo</a>
-          <a class="btn btn-secondary" href="/contact/">Talk to sales</a>
+    </div>
+  </section>
+
+  <section class="section section--rule" data-reveal>
+    <div class="container">
+      <div class="pricing-strip">
+        <div data-show-region="priced">
+          <div class="pricing-strip-grid">
+            <div>
+              <p class="label">Plans from</p>
+              <p class="plan-amount" style="margin-top:8px"><span class="price-slot" data-price="counter.first"></span></p>
+              <p class="small muted" style="margin-top:8px">first year, per outlet <span data-price-text="tax"></span></p>
+            </div>
+            <div class="pricing-strip-right">
+              <ul class="pricing-facts">
+                <li>EVERY DEVICE INCLUDED</li>
+                <li>14-DAY FREE TRIAL</li>
+                <li>INDIA AND UAE BILLING</li>
+              </ul>
+              <a class="btn" href="/pricing/">See all plans</a>
+            </div>
+          </div>
+        </div>
+        <div data-show-region="none">
+          <div class="pricing-strip-grid">
+            <div>
+              <p class="h3">Priced for your country</p>
+              <p class="muted" style="margin-top:6px">ForkStack is sold in India and the UAE. Talk to us for plans and a quote.</p>
+            </div>
+            <div class="btn-row">
+              <a class="btn" href="/contact/">Talk to sales</a>
+              <a class="btn btn--ghost" href="/pricing/">See the plans</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" data-reveal>
+    <div class="container">
+      <div class="cta-tile">
+        <div>
+          <h2 class="h2">See it run before you decide.</h2>
+          <p>Twenty-five real screens from a dinner service. No sign-up.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--light btn--lg" href="/demo/">Open the demo</a>
+          <a class="btn btn--ghost-light btn--lg" href="/contact/">Talk to sales</a>
         </div>
       </div>
     </div>
@@ -388,44 +529,20 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <div class="cols">
-      <div>
-        <h5>Product</h5>
-        <ul>
-          <li><a href="/forkstack-ai/">ForkStack AI</a></li>
-          <li><a href="/erp/">ERP</a></li>
-          <li><a href="/pos/">POS</a></li>
-          <li><a href="/download/">Download</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5>Company</h5>
-        <ul>
-          <li><a href="/contact/">Contact</a></li>
-          <li><a href="/legal/privacy/">Privacy</a></li>
-          <li><a href="/legal/terms/">Terms</a></li>
-        </ul>
-      </div>
-      <div>
-        <h5>Support</h5>
-        <ul>
-          <li><a href="/contact/">Get help</a></li>
-        </ul>
-      </div>
-      <div>
-        <a class="brand" href="/"><img class="logo-on-paper" src="/assets/brand/logo.svg" alt="ForkStack" width="139" height="32"><img class="logo-on-dark" src="/assets/brand/logo-dark.svg" alt="" aria-hidden="true" width="139" height="32"></a>
-        <p class="small block">AI software for restaurants. The assistant, the till and the back office on one system.</p>
-        <p class="mono small" style="margin-top:8px">Suite 3.4.33</p>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand"><img src="/assets/brand/logo.svg" width="139" height="32" alt="ForkStack"><p>Restaurant software: the till, the back office, and an assistant that answers from both.</p></div>
+      <div class="footer-cols">
+        <div><h4>Products</h4><ul><li><a href="/pos/">POS</a></li><li><a href="/erp/">ERP</a></li><li><a href="/forkstack-ai/">ForkStack AI</a></li><li><a href="/download/">Download</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="/pricing/">Pricing</a></li><li><a href="/demo/">Demo</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="/legal/privacy/">Privacy</a></li><li><a href="/legal/terms/">Terms</a></li></ul></div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 ForkStack</span>
-      <span class="mono">United Arab Emirates</span>
-    </div>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> ForkStack · United Arab Emirates</span></div>
   </div>
 </footer>
 
-<script src="/site.js?v=20261101l" defer></script>
+<script src="/site.js?v=10" defer></script>
+<script src="/home.js?v=10" defer></script>
 </body>
 </html>

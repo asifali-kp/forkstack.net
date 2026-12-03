@@ -1,0 +1,25 @@
+{
+  "currency": "₹",
+  "locale": "en-IN",
+  "plans": {
+    "counter": {
+      "first": 8500,
+      "renew": 6000
+    },
+    "cafe": {
+      "first": 13500,
+      "renew": 7000
+    },
+    "restaurant": {
+      "first": 18500,
+      "renew": 9000
+    }
+  },
+  "text": {
+    "country": "India",
+    "currencyName": "Indian rupees",
+    "tax": "+ 18% GST",
+    "taxNote": "Prices exclude 18% GST.",
+    "taxAnswer": "No. Prices exclude 18% GST, which is added to the invoice."
+  }
+}

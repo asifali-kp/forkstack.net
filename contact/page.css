@@ -1,0 +1,142 @@
+/* Contact page layout and form overrides */
+
+.contact-head {
+  padding: clamp(44px, 6vw, 72px) 0 clamp(32px, 4vw, 48px);
+}
+
+.contact-head .display {
+  max-width: 16ch;
+}
+
+.contact-head .lede {
+  margin-top: 18px;
+}
+
+.contact-main {
+  padding: clamp(40px, 5vw, 64px) 0 clamp(64px, 7vw, 96px);
+  border-top: 1px solid var(--line);
+}
+
+.contact-left {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.contact-points {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+
+.contact-points li {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 15.5px;
+  color: var(--ink-2);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.contact-card .ui-frame {
+  box-shadow: var(--shadow-frame);
+}
+
+.contact-card-rows {
+  display: grid;
+}
+
+.contact-card-row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 12.5px;
+}
+
+.contact-card-row:last-child {
+  border-bottom: 0;
+}
+
+.contact-card-k {
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 11px;
+}
+
+.contact-card-v {
+  color: var(--ink);
+  word-break: break-word;
+}
+
+.contact-card-v a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-2);
+  transition: border-color 150ms ease, color 150ms ease;
+}
+
+.contact-card-v a:hover {
+  color: var(--brand);
+  border-bottom-color: var(--brand);
+}
+
+.contact-panel {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-tile);
+  padding: 32px;
+}
+
+.contact-panel .field label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.contact-panel .field input,
+.contact-panel .field select,
+.contact-panel .field textarea {
+  border-radius: 6px;
+  border: 1px solid var(--line-2);
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.contact-panel .field input:focus,
+.contact-panel .field select:focus,
+.contact-panel .field textarea:focus {
+  border-color: var(--brand);
+  outline: 2px solid var(--brand-soft);
+  outline-offset: 0;
+}
+
+.contact-panel .btn--brand {
+  display: flex;
+  width: 100%;
+  margin-top: 16px;
+}
+
+.contact-panel .form-note {
+  text-align: left;
+  margin-top: 14px;
+}
+
+@media (max-width: 600px) {
+  .contact-panel {
+    padding: 22px;
+  }
+
+  .contact-card-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
