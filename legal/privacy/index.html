@@ -50,7 +50,7 @@
   <section class="legal-head">
     <div class="container">
       <h1 class="display">Privacy</h1>
-      <p class="label">Last updated 2026-11-06</p>
+      <p class="label">Last updated 2026-12-29</p>
     </div>
   </section>
 
@@ -91,10 +91,15 @@
           <p>A till keeps a local replica of the data it needs to keep billing during an outage — the menu, the tables, open orders, staff and their hashed PINs, and an outbox of actions not yet sent to the server. It lives in the browser's IndexedDB, or in the equivalent store inside the desktop and mobile apps. It is pruned as it ages and is cleared when the device is unpaired from the outlet.</p>
 
           <h2 id="the-ai-assistant">The AI assistant</h2>
-          <p>The assistant answers questions using read-only tools that query your own records. It has no tool that creates, edits or deletes anything. Figures are computed on the server and handed to the model as data; the model chooses which tools to call and how to explain the result. Your question, and the data needed to answer it, are sent to the model provider for the duration of that request. The model provider is Google, through the Gemini API. The assistant is online-only — it does not run against the offline replica.</p>
+          <p>The assistant answers questions using tools that query your own records. It can also make four kinds of change: approve or reject a pending request, record a payment or adjustment for an employee, mark a dish available or out of stock, and move a bulk order to its next status. It makes one only after showing you the exact change and getting your confirmation in the chat. Figures are computed on the server and handed to the model as data; the model chooses which tools to call and how to explain the result. Your question, and the data needed to answer it, are sent to the model provider for the duration of that request. If you ask by voice, the recording is sent to the same provider to be turned into text. The model provider is Google, through the Gemini API. The assistant is online-only — it does not run against the offline replica.</p>
 
           <h2 id="the-forkstack-ai-app">The ForkStack AI app</h2>
-          <p>The ForkStack AI app for iPhone and iPad signs in with your ForkStack account and reads your business's records to show figures and answer questions; it cannot change anything. Before the first question is sent, the app asks for your permission to share your questions, and the records needed to answer them, with the AI model provider named above, and you can withdraw that permission at any time in Account &amp; Privacy. On the device the app keeps your sign-in in the iOS Keychain and the conversation currently on screen; signing out ends the session, and Account &amp; Privacy can clear the conversation. The app has no advertising, analytics or tracking. To have your account and its data deleted, ask your organization's administrator or use "Request account deletion" in the app, which writes to support@forkstack.net.</p>
+          <p>The ForkStack AI app for iPhone, iPad and Android signs in with your ForkStack account and reads your business's records to show figures and answer questions. It changes something only when you confirm it: the assistant's four actions above, or approving a new till for your business. The app has no advertising, analytics or tracking.</p>
+          <p><strong>Permission.</strong> Before the first question is sent, the app asks for your permission to share your questions, voice recordings, and the records needed to answer them with the AI model provider named above. You can withdraw it at any time in Account &amp; Privacy.</p>
+          <p><strong>Microphone.</strong> The app records only while you ask a question by voice. The recording passes through ForkStack's servers to the AI model provider, comes back as text for you to check, and is then deleted from your device. ForkStack does not keep it.</p>
+          <p><strong>On your device.</strong> The app keeps your sign-in in the iOS Keychain or in encrypted storage on Android, along with your questions and answers and any posts you save. Account &amp; Privacy can clear the conversation, and removing the app removes the rest.</p>
+          <p><strong>Reporting an answer.</strong> If you report an AI answer, the answer and your note are sent to ForkStack so we can look into it.</p>
+          <p><strong>Deleting your account.</strong> Ask your organization's administrator, use "Request account deletion" under Account &amp; Privacy in the app, or write to <a href="mailto:support@forkstack.net">support@forkstack.net</a> from the email address you sign in with. We delete your account and the personal details in it. Business records you entered, such as bills, belong to the business and are kept as described under Retention.</p>
 
           <h2 id="this-website">This website</h2>
           <p>This site sets no cookies, runs no analytics and embeds no trackers. It loads two web fonts from Google Fonts, which means Google receives the request for those files. The contact form does not submit to a server: it opens your own mail client with the details you typed, so nothing reaches us until you press send in your mail app.</p>
