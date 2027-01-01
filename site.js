@@ -578,6 +578,21 @@
         return res.json();
       })
       .then(function (data) {
+        // The price list from the admin panel, when it answers in time; the file above is the fallback.
+        var host = region === 'ae' ? 'https://api-ae.forkstack.net' : 'https://api.forkstack.net';
+        var live = fetch(host + '/api/plans/prices?country=' + (region === 'ae' ? 'AE' : 'IN'))
+          .then(function (res) { return res.ok ? res.json() : null; })
+          .then(function (now) {
+            Object.keys(data.plans).forEach(function (id) {
+              var p = now && now.plans && now.plans[id];
+              if (p && p.first > 0 && p.renew > 0) data.plans[id] = { first: p.first, renew: p.renew };
+            });
+          })
+          .catch(function () {});
+        var late = new Promise(function (done) { setTimeout(done, 2000); });
+        return Promise.race([live, late]).then(function () { return data; });
+      })
+      .then(function (data) {
         if (!data || typeof data.currency !== 'string' || typeof data.locale !== 'string' ||
             !data.plans || !data.text) {
           throw new Error('Invalid pricing payload');
